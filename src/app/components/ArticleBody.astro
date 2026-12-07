@@ -5,7 +5,11 @@ import RouteStory from "./RouteStory.astro";
 
 interface Props { route?: CollectionEntry<"blog">["data"]["route"] }
 const { route } = Astro.props;
-const html = await optimizeArticleImages(await Astro.slots.render("default"));
+let html = await optimizeArticleImages(await Astro.slots.render("default"));
+if (html.includes("<math")) {
+  const { typesetArticleMath } = await import("../lib/article-math");
+  html = await typesetArticleMath(html);
+}
 const marker = /<!--\s*route\s*-->/;
 const position = route ? marker.exec(html) : null;
 const before = position ? html.slice(0, position.index) : "";
