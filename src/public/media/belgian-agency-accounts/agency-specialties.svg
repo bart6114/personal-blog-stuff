@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="507" viewBox="0 0 388.8 273.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>Gross margin in 2025: changes in the combined figure and at the median firm</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Gross margin in 2025: changes in the combined figure and at the median firm</dc:title>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 273.6
+L 388.8 273.6
+L 388.8 0
+L 0 0
+z
+" style="fill: #f7f7f8"/>
+  </g>
+  <g id="patch_2">
+   <path d="M 17.496 94.1184
+L 367.416 94.1184
+L 367.416 93.5712
+L 17.496 93.5712
+z
+" style="fill: #c8c8cd"/>
+  </g>
+  <g id="patch_3">
+   <path d="M 158.204757 128.3184
+L 200.232 128.3184
+L 200.232 106.704
+L 158.204757 106.704
+z
+" style="fill: #c78382"/>
+  </g>
+  <g id="patch_4">
+   <path d="M 200.232 131.0544
+L 200.97072 131.0544
+L 200.97072 103.6944
+L 200.232 103.6944
+z
+" style="fill: #51515e"/>
+  </g>
+  <g id="patch_5">
+   <path d="M 17.496 136.8
+L 367.416 136.8
+L 367.416 136.2528
+L 17.496 136.2528
+z
+" style="fill: #c8c8cd"/>
+  </g>
+  <g id="patch_6">
+   <path d="M 200.232 171
+L 239.838675 171
+L 239.838675 149.3856
+L 200.232 149.3856
+z
+" style="fill: #a6b488"/>
+  </g>
+  <g id="patch_7">
+   <path d="M 200.232 173.736
+L 200.97072 173.736
+L 200.97072 146.376
+L 200.232 146.376
+z
+" style="fill: #51515e"/>
+  </g>
+  <g id="patch_8">
+   <path d="M 17.496 179.4816
+L 367.416 179.4816
+L 367.416 178.9344
+L 17.496 178.9344
+z
+" style="fill: #c8c8cd"/>
+  </g>
+  <g id="patch_9">
+   <path d="M 200.232 213.6816
+L 222.231662 213.6816
+L 222.231662 192.0672
+L 200.232 192.0672
+z
+" style="fill: #a6b488"/>
+  </g>
+  <g id="patch_10">
+   <path d="M 200.232 216.4176
+L 200.97072 216.4176
+L 200.97072 189.0576
+L 200.232 189.0576
+z
+" style="fill: #51515e"/>
+  </g>
+  <g id="patch_11">
+   <path d="M 17.496 222.1632
+L 367.416 222.1632
+L 367.416 221.616
+L 17.496 221.616
+z
+" style="fill: #c8c8cd"/>
+  </g>
+  <g id="patch_12">
+   <path d="M 200.232 256.3632
+L 264.396546 256.3632
+L 264.396546 234.7488
+L 200.232 234.7488
+z
+" style="fill: #a6b488"/>
+  </g>
+  <g id="patch_13">
+   <path d="M 200.232 259.0992
+L 200.97072 259.0992
+L 200.97072 231.7392
+L 200.232 231.7392
+z
+" style="fill: #51515e"/>
+  </g>
+  <g id="text_1">
+   <text style="font-weight: 700; font-size: 15px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #232333" x="17.496" y="28.505689" transform="rotate(-0 17.496 28.505689)">Which agencies grew in 2025?</text>
+  </g>
+  <g id="text_2">
+   <text style="font-size: 10.7px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #51515e" x="17.496" y="52.564138" transform="rotate(-0 17.496 52.564138)">Gross margin vs 2024 · up to 150 payroll FTEs in 2025</text>
+  </g>
+  <g id="text_3">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #232333" x="17.496" y="85.215091" transform="rotate(-0 17.496 85.215091)">Service</text>
+  </g>
+  <g id="text_4">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #232333" x="214.6176" y="85.215091" transform="rotate(-0 214.6176 85.215091)">Combined</text>
+  </g>
+  <g id="text_5">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #232333" x="367.416" y="85.215091" transform="rotate(-0 367.416 85.215091)">Median firm</text>
+  </g>
+  <g id="text_6">
+   <text style="font-weight: 700; font-size: 10.8px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #232333" x="17.496" y="115.791722" transform="rotate(-0 17.496 115.791722)">Software studios</text>
+  </g>
+  <g id="text_7">
+   <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #51515e" x="17.496" y="135.298702" transform="rotate(-0 17.496 135.298702)">47 firms</text>
+  </g>
+  <g id="text_8">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #232333" x="153.539157" y="120.509491" transform="rotate(-0 153.539157 120.509491)">−6.2%</text>
+  </g>
+  <g id="text_9">
+   <text style="font-size: 11px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #232333" x="367.416" y="120.76828" transform="rotate(-0 367.416 120.76828)">−3.0%</text>
+  </g>
+  <g id="text_10">
+   <text style="font-weight: 700; font-size: 10.8px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #232333" x="17.496" y="158.473216" transform="rotate(-0 17.496 158.473216)">Data engineering</text>
+  </g>
+  <g id="text_11">
+   <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #51515e" x="17.496" y="177.980302" transform="rotate(-0 17.496 177.980302)">49 firms</text>
+  </g>
+  <g id="text_12">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #232333" x="244.504275" y="163.191091" transform="rotate(-0 244.504275 163.191091)">+5.8%</text>
+  </g>
+  <g id="text_13">
+   <text style="font-size: 11px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #232333" x="367.416" y="163.44988" transform="rotate(-0 367.416 163.44988)">+3.4%</text>
+  </g>
+  <g id="text_14">
+   <text style="font-weight: 700; font-size: 10.8px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #232333" x="17.496" y="201.154816" transform="rotate(-0 17.496 201.154816)">AI agencies</text>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #51515e" x="17.496" y="220.661902" transform="rotate(-0 17.496 220.661902)">74 firms</text>
+  </g>
+  <g id="text_16">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #232333" x="226.897262" y="205.872691" transform="rotate(-0 226.897262 205.872691)">+3.2%</text>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 11px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #232333" x="367.416" y="206.13148" transform="rotate(-0 367.416 206.13148)">+1.8%</text>
+  </g>
+  <g id="text_18">
+   <text style="font-weight: 700; font-size: 10.8px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #232333" x="17.496" y="243.836416" transform="rotate(-0 17.496 243.836416)">Business intelligence</text>
+  </g>
+  <g id="text_19">
+   <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #51515e" x="17.496" y="263.343502" transform="rotate(-0 17.496 263.343502)">35 firms</text>
+  </g>
+  <g id="text_20">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #232333" x="269.062146" y="248.554291" transform="rotate(-0 269.062146 248.554291)">+9.4%</text>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 11px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #232333" x="367.416" y="248.81308" transform="rotate(-0 367.416 248.81308)">+2.4%</text>
+  </g>
+ </g>
+</svg>
