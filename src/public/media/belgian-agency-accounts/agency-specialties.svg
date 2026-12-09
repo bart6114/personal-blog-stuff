@@ -38,10 +38,10 @@ z
 " style="fill: #c8c8cd"/>
   </g>
   <g id="patch_3">
-   <path d="M 158.204757 128.3184
+   <path d="M 159.109366 128.3184
 L 200.232 128.3184
 L 200.232 106.704
-L 158.204757 106.704
+L 159.109366 106.704
 z
 " style="fill: #c78382"/>
   </g>
@@ -63,8 +63,8 @@ z
   </g>
   <g id="patch_6">
    <path d="M 200.232 171
-L 239.838675 171
-L 239.838675 149.3856
+L 241.736467 171
+L 241.736467 149.3856
 L 200.232 149.3856
 z
 " style="fill: #a6b488"/>
@@ -87,8 +87,8 @@ z
   </g>
   <g id="patch_9">
    <path d="M 200.232 213.6816
-L 222.231662 213.6816
-L 222.231662 192.0672
+L 221.242350 213.6816
+L 221.242350 192.0672
 L 200.232 192.0672
 z
 " style="fill: #a6b488"/>
@@ -111,8 +111,8 @@ z
   </g>
   <g id="patch_12">
    <path d="M 200.232 256.3632
-L 264.396546 256.3632
-L 264.396546 234.7488
+L 270.477454 256.3632
+L 270.477454 234.7488
 L 200.232 234.7488
 z
 " style="fill: #a6b488"/>
@@ -144,49 +144,49 @@ z
    <text style="font-weight: 700; font-size: 10.8px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #232333" x="17.496" y="115.791722" transform="rotate(-0 17.496 115.791722)">Software studios</text>
   </g>
   <g id="text_7">
-   <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #51515e" x="17.496" y="135.298702" transform="rotate(-0 17.496 135.298702)">47 firms</text>
+   <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #51515e" x="17.496" y="135.298702" transform="rotate(-0 17.496 135.298702)">46 firms</text>
   </g>
   <g id="text_8">
-   <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #232333" x="153.539157" y="120.509491" transform="rotate(-0 153.539157 120.509491)">−6.2%</text>
+   <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #232333" x="154.443766" y="120.509491" transform="rotate(-0 154.443766 120.509491)">−6.0%</text>
   </g>
   <g id="text_9">
-   <text style="font-size: 11px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #232333" x="367.416" y="120.76828" transform="rotate(-0 367.416 120.76828)">−3.0%</text>
+   <text style="font-size: 11px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #232333" x="367.416" y="120.76828" transform="rotate(-0 367.416 120.76828)">−2.7%</text>
   </g>
   <g id="text_10">
    <text style="font-weight: 700; font-size: 10.8px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #232333" x="17.496" y="158.473216" transform="rotate(-0 17.496 158.473216)">Data engineering</text>
   </g>
   <g id="text_11">
-   <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #51515e" x="17.496" y="177.980302" transform="rotate(-0 17.496 177.980302)">49 firms</text>
+   <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #51515e" x="17.496" y="177.980302" transform="rotate(-0 17.496 177.980302)">45 firms</text>
   </g>
   <g id="text_12">
-   <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #232333" x="244.504275" y="163.191091" transform="rotate(-0 244.504275 163.191091)">+5.8%</text>
+   <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #232333" x="246.402067" y="163.191091" transform="rotate(-0 246.402067 163.191091)">+6.1%</text>
   </g>
   <g id="text_13">
-   <text style="font-size: 11px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #232333" x="367.416" y="163.44988" transform="rotate(-0 367.416 163.44988)">+3.4%</text>
+   <text style="font-size: 11px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #232333" x="367.416" y="163.44988" transform="rotate(-0 367.416 163.44988)">+3.6%</text>
   </g>
   <g id="text_14">
    <text style="font-weight: 700; font-size: 10.8px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #232333" x="17.496" y="201.154816" transform="rotate(-0 17.496 201.154816)">AI agencies</text>
   </g>
   <g id="text_15">
-   <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #51515e" x="17.496" y="220.661902" transform="rotate(-0 17.496 220.661902)">74 firms</text>
+   <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #51515e" x="17.496" y="220.661902" transform="rotate(-0 17.496 220.661902)">67 firms</text>
   </g>
   <g id="text_16">
-   <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #232333" x="226.897262" y="205.872691" transform="rotate(-0 226.897262 205.872691)">+3.2%</text>
+   <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #232333" x="225.907950" y="205.872691" transform="rotate(-0 225.907950 205.872691)">+3.1%</text>
   </g>
   <g id="text_17">
-   <text style="font-size: 11px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #232333" x="367.416" y="206.13148" transform="rotate(-0 367.416 206.13148)">+1.8%</text>
+   <text style="font-size: 11px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #232333" x="367.416" y="206.13148" transform="rotate(-0 367.416 206.13148)">+2.4%</text>
   </g>
   <g id="text_18">
    <text style="font-weight: 700; font-size: 10.8px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #232333" x="17.496" y="243.836416" transform="rotate(-0 17.496 243.836416)">Business intelligence</text>
   </g>
   <g id="text_19">
-   <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #51515e" x="17.496" y="263.343502" transform="rotate(-0 17.496 263.343502)">35 firms</text>
+   <text style="font-size: 9px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #51515e" x="17.496" y="263.343502" transform="rotate(-0 17.496 263.343502)">32 firms</text>
   </g>
   <g id="text_20">
-   <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #232333" x="269.062146" y="248.554291" transform="rotate(-0 269.062146 248.554291)">+9.4%</text>
+   <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #232333" x="275.143054" y="248.554291" transform="rotate(-0 275.143054 248.554291)">+10.3%</text>
   </g>
   <g id="text_21">
-   <text style="font-size: 11px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #232333" x="367.416" y="248.81308" transform="rotate(-0 367.416 248.81308)">+2.4%</text>
+   <text style="font-size: 11px; font-family: 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #232333" x="367.416" y="248.81308" transform="rotate(-0 367.416 248.81308)">+3.2%</text>
   </g>
  </g>
 </svg>
