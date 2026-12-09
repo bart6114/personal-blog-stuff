@@ -1,7 +1,7 @@
 ---
 title: "Is AI costing agencies work? An early look at 88 Belgian firms"
 description: "Gross-margin growth slowed across 88 Belgian agencies. Software studios went into reverse, while firms that combined reporting with data engineering held up better. What can the accounts tell us about AI?"
-slug: "is-ai-showing-up-in-belgian-agency-accounts"
+slug: "is-ai-costing-agencies-work-an-early-look-at-88-belgian-firms"
 publishedAt: "2026-12-09T12:40:03Z"
 draft: false
 image: "/media/belgian-agency-accounts/linkedin-chart.png"
