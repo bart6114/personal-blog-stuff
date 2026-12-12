@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 412" font-family="system-ui,sans-serif" font-size="12" fill="#232333">
+<title>Blood lactate and heart rate at six stages for three treadmill inclines</title><rect width="360" height="412" fill="white"/>
+<text x="4" y="44" text-anchor="start" font-weight="600">Blood lactate (mmol/L)</text>
+<text x="28" y="198.0" text-anchor="end" font-weight="400">0</text>
+<path d="M33 194.0H350" stroke="#232333" stroke-opacity=".14"/>
+<text x="28" y="172.91" text-anchor="end" font-weight="400">2</text>
+<path d="M33 168.91H350" stroke="#232333" stroke-opacity=".14"/>
+<text x="28" y="147.82" text-anchor="end" font-weight="400">4</text>
+<path d="M33 143.82H350" stroke="#232333" stroke-opacity=".14"/>
+<text x="28" y="122.73" text-anchor="end" font-weight="400">6</text>
+<path d="M33 118.73H350" stroke="#232333" stroke-opacity=".14"/>
+<text x="28" y="97.64" text-anchor="end" font-weight="400">8</text>
+<path d="M33 93.64H350" stroke="#232333" stroke-opacity=".14"/>
+<text x="28" y="72.55" text-anchor="end" font-weight="400">10</text>
+<path d="M33 68.55H350" stroke="#232333" stroke-opacity=".14"/>
+<text x="43" y="213" text-anchor="middle" font-weight="400">Rest</text>
+<text x="99" y="213" text-anchor="middle" font-weight="400">Warm-up</text>
+<text x="155" y="213" text-anchor="middle" font-weight="400">Int. 1</text>
+<text x="211" y="213" text-anchor="middle" font-weight="400">Int. 2</text>
+<text x="267" y="213" text-anchor="middle" font-weight="400">Int. 3</text>
+<text x="323" y="213" text-anchor="middle" font-weight="400">Cool-down</text>
+<path d="M7 14h28" stroke="#0072B2" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="21" cy="14" r="3.5" fill="#0072B2"/>
+<text x="40" y="18" text-anchor="start" font-weight="400">1% grade</text>
+<polyline points="39,172.67 95,156.36 151,135.04 207,103.67 263,92.38 319,161.38" fill="none" stroke="#0072B2" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="39" cy="172.67" r="3.5" fill="#0072B2"/>
+<circle cx="95" cy="156.36" r="3.5" fill="#0072B2"/>
+<circle cx="151" cy="135.04" r="3.5" fill="#0072B2"/>
+<circle cx="207" cy="103.67" r="3.5" fill="#0072B2"/>
+<circle cx="263" cy="92.38" r="3.5" fill="#0072B2"/>
+<circle cx="319" cy="161.38" r="3.5" fill="#0072B2"/>
+<path d="M126 14h28" stroke="#C34D00" stroke-width="2" stroke-dasharray="6 3"/>
+<rect x="137" y="11" width="6" height="6" fill="#C34D00"/>
+<text x="159" y="18" text-anchor="start" font-weight="400">8% grade</text>
+<polyline points="43,158.87 99,173.93 155,106.18 211,106.18 267,92.38 323,161.38" fill="none" stroke="#C34D00" stroke-width="2" stroke-dasharray="6 3"/>
+<rect x="40" y="155.87" width="6" height="6" fill="#C34D00"/>
+<rect x="96" y="170.93" width="6" height="6" fill="#C34D00"/>
+<rect x="152" y="103.18" width="6" height="6" fill="#C34D00"/>
+<rect x="208" y="103.18" width="6" height="6" fill="#C34D00"/>
+<rect x="264" y="89.38" width="6" height="6" fill="#C34D00"/>
+<rect x="320" y="158.38" width="6" height="6" fill="#C34D00"/>
+<path d="M245 14h28" stroke="#007F5F" stroke-width="2" stroke-dasharray="7 3 2 3"/>
+<path d="M259 10l4 7h-8Z" fill="#007F5F"/>
+<text x="278" y="18" text-anchor="start" font-weight="400">15% grade</text>
+<polyline points="47,152.6 103,176.44 159,109.95 215,76.07 271,63.53 327,151.35" fill="none" stroke="#007F5F" stroke-width="2" stroke-dasharray="7 3 2 3"/>
+<path d="M47 148.6l4 7h-8Z" fill="#007F5F"/>
+<path d="M103 172.44l4 7h-8Z" fill="#007F5F"/>
+<path d="M159 105.95l4 7h-8Z" fill="#007F5F"/>
+<path d="M215 72.07l4 7h-8Z" fill="#007F5F"/>
+<path d="M271 59.53l4 7h-8Z" fill="#007F5F"/>
+<path d="M327 147.35l4 7h-8Z" fill="#007F5F"/>
+<text x="4" y="235" text-anchor="start" font-weight="600">Heart rate (bpm)</text>
+<rect x="140" y="254.67" width="147" height="10.22" fill="#dedede"/>
+<text x="28" y="373.67" text-anchor="end" font-weight="400">50</text>
+<path d="M33 369.67H350" stroke="#232333" stroke-opacity=".14"/>
+<text x="28" y="348.11" text-anchor="end" font-weight="400">75</text>
+<path d="M33 344.11H350" stroke="#232333" stroke-opacity=".14"/>
+<text x="28" y="322.56" text-anchor="end" font-weight="400">100</text>
+<path d="M33 318.56H350" stroke="#232333" stroke-opacity=".14"/>
+<text x="28" y="297.0" text-anchor="end" font-weight="400">125</text>
+<path d="M33 293.0H350" stroke="#232333" stroke-opacity=".14"/>
+<text x="28" y="271.44" text-anchor="end" font-weight="400">150</text>
+<path d="M33 267.44H350" stroke="#232333" stroke-opacity=".14"/>
+<text x="43" y="404" text-anchor="middle" font-weight="400">Rest</text>
+<text x="99" y="404" text-anchor="middle" font-weight="400">Warm-up</text>
+<text x="155" y="404" text-anchor="middle" font-weight="400">Int. 1</text>
+<text x="211" y="404" text-anchor="middle" font-weight="400">Int. 2</text>
+<text x="267" y="404" text-anchor="middle" font-weight="400">Int. 3</text>
+<text x="323" y="404" text-anchor="middle" font-weight="400">Cool-down</text>
+<polyline points="39,377.84 95,289.93 151,269.49 207,260.29 263,257.22 319,289.93" fill="none" stroke="#0072B2" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="39" cy="377.84" r="3.5" fill="#0072B2"/>
+<circle cx="95" cy="289.93" r="3.5" fill="#0072B2"/>
+<circle cx="151" cy="269.49" r="3.5" fill="#0072B2"/>
+<circle cx="207" cy="260.29" r="3.5" fill="#0072B2"/>
+<circle cx="263" cy="257.22" r="3.5" fill="#0072B2"/>
+<circle cx="319" cy="289.93" r="3.5" fill="#0072B2"/>
+<polyline points="43,370.69 99,298.11 155,267.44 211,259.27 267,257.22 323,287.89" fill="none" stroke="#C34D00" stroke-width="2" stroke-dasharray="6 3"/>
+<rect x="40" y="367.69" width="6" height="6" fill="#C34D00"/>
+<rect x="96" y="295.11" width="6" height="6" fill="#C34D00"/>
+<rect x="152" y="264.44" width="6" height="6" fill="#C34D00"/>
+<rect x="208" y="256.27" width="6" height="6" fill="#C34D00"/>
+<rect x="264" y="254.22000000000003" width="6" height="6" fill="#C34D00"/>
+<rect x="320" y="284.89" width="6" height="6" fill="#C34D00"/>
+<polyline points="47,371.71 103,296.07 159,264.38 215,259.27 271,258.24 327,296.07" fill="none" stroke="#007F5F" stroke-width="2" stroke-dasharray="7 3 2 3"/>
+<path d="M47 367.71l4 7h-8Z" fill="#007F5F"/>
+<path d="M103 292.07l4 7h-8Z" fill="#007F5F"/>
+<path d="M159 260.38l4 7h-8Z" fill="#007F5F"/>
+<path d="M215 255.26999999999998l4 7h-8Z" fill="#007F5F"/>
+<path d="M271 254.24l4 7h-8Z" fill="#007F5F"/>
+<path d="M327 292.07l4 7h-8Z" fill="#007F5F"/>
+</svg>

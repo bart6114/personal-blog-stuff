@@ -38,6 +38,11 @@ const after = position ? html.slice(position.index + position[0].length) : html;
     // Keep ordinary endnotes when a reference is missing or JavaScript is unavailable.
     if (!entries.length || entries.some((entry) => !entry.reference)) return;
 
+    for (const { note, reference } of entries) {
+      note.addEventListener("mouseenter", () => reference!.setAttribute("data-note-hover", ""));
+      note.addEventListener("mouseleave", () => reference!.removeAttribute("data-note-hover"));
+    }
+
     let pending = false;
     const layout = () => {
       pending = false;

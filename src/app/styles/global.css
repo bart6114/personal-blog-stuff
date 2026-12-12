@@ -636,6 +636,12 @@ td {
 }
 
 @media screen and (min-width: 1280px) {
+  .article-body[data-sidenotes] {
+    /* Keep the last paragraph's margin inside the measured height even when
+       the sidenote padding drops to zero. */
+    display: flow-root;
+  }
+
   .article-body[data-sidenotes] [data-footnotes] {
     margin: 0;
     padding: 0;
@@ -688,6 +694,13 @@ td {
 
 .article-body a:hover {
   background-color: rgb(166 180 136 / 22%);
+}
+
+.article-body a[data-footnote-ref][data-note-hover] {
+  color: var(--text);
+  background: var(--link-accent);
+  box-shadow: 0 0 0 0.3em var(--link-accent);
+  border-radius: 0.2em;
 }
 
 @keyframes planet-hover {
