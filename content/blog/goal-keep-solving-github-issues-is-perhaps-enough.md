@@ -26,7 +26,7 @@ What if I just ran Codex on a Mac mini and gave it one long-term goal?
 Give it access to the repository, the documentation, the logs and whatever else you use to develop and debug your application. Make sure it can actually run the thing. It picks up an issue, implements the change, tries it out, runs the tests, opens a pull request and moves on to the next issue.
 
 <figure class="article-image">
-  <img src="/media/goal-keep-solving-github-issues-is-perhaps-enough/issue-loop.svg" width="720" height="246" alt="Your team files GitHub issues. One Codex session runs on its own Mac mini with the command /goal “keep solving issues”. While your team reviews each pull request, Codex picks up the next issue." />
+  <img src="/media/goal-keep-solving-github-issues-is-perhaps-enough/issue-loop.svg" width="720" height="552" alt="Your team talks to customers and files GitHub issues. One Codex session on its own Mac mini runs /goal “keep solving issues”. It asks the team for input or validation when needed, opens a PR and picks up the next issue. CI/CD tests and deploys changes. Customers try them out and share feedback that shapes the next issues." />
 </figure>
 
 The interesting bit for me is *keep*. Say I log a bug tomorrow and we decide it's worth fixing. Why would I have to go back to Codex and ask it to fix that one as well?
@@ -45,7 +45,7 @@ You'd obviously have to tweak a few things to get this to work for your team.
 - Only let the agent pick up well-defined issues that add value and fit with where you want to take the product.
 - Give it clear guidelines on architecture and coding conventions.
 - If a change is complex or could have a big impact, have it run the plan by you first.
-- Make it easy to review a PR or assign it to someone else.
+- Let routine changes go live as soon as the checks pass. When a PR does need a second pair of eyes, make it easy to assign it to the right person.
 - Be prepared to live with the occasional minor regression. Catch it quickly and have the agent add a test so you don't ship the same bug twice.
 - Perhaps have the agent stop picking up new issues once you have X PRs waiting for review and start again when you're below that limit.
 
@@ -53,21 +53,27 @@ If you can keep up with the reviews, scaling this should be fairly straightforwa
 
 Some of this will probably require a bit of custom tooling. You could create a GitHub issue for that as well.
 
-> Whenever a PR fixes a bug, have CI deploy a preview. Post the link in the original issue and ask whoever reported the bug to try out the fix. Run our PR review skill and link to the report from the PR.
-
-Say I reported that my new delivery address disappears as soon as I refresh the page. I can try that again in the preview.
-
-The report groups related code changes by what they do. A developer reviewing the PR can expand “Change delivery address” and follow the change from the form through the API to the database, with the relevant tests alongside it. At that point I'd quite like to know where they're going to ship the order I placed yesterday.
+> Whenever a PR fixes a bug, have CI deploy a preview and post the link in the original issue. If the fix needs validating, ask whoever reported the bug to try it out. Run our PR review skill and link to the report from the PR.
 
 I suspect I'd spend quite a bit more time figuring out how to make this configurable for everyone than it would take you to have Codex set it up for your team.
 
-As someone trying to move the product forward,<sup><a href="#note-roles" id="ref-roles" data-footnote-ref aria-label="Footnote 2" role="doc-noteref">2</a></sup> I'd be creating issues, answering questions and reviewing changes. All of which I can do in GitHub.<sup><a href="#note-input" id="ref-input" data-footnote-ref aria-label="Footnote 3" role="doc-noteref">3</a></sup>
+Say I reported that my new delivery address disappears as soon as I refresh the page. I can try that again in the preview.
+
+The report groups related code changes by what they do. A developer reviewing the PR can expand “Change delivery address” and follow the change from the form through the API to the database, with the relevant tests alongside it.
+
+Once the fix is live, ask me whether my address sticks and I'll tell you it does. Ask me why I changed it in the first place and you'll find out I was trying to get the order I placed yesterday delivered to the right house.
+
+Perhaps we should let people change the delivery address on an open order. That might be worth a GitHub issue.
+
+As someone trying to move the product forward,<sup><a href="#note-roles" id="ref-roles" data-footnote-ref aria-label="Footnote 2" role="doc-noteref">2</a></sup> I'd be talking to customers. I can turn those conversations into issues, answer questions and validate changes where needed, all in GitHub.<sup><a href="#note-input" id="ref-input" data-footnote-ref aria-label="Footnote 3" role="doc-noteref">3</a></sup>
 
 Perhaps that's enough. With this setup, you basically have a virtual teammate who never gets tired.
 
 ## How I'd actually get this show on the road
 
-I'd start with one agent and one repo. In `AGENTS.md` I'd explain the architecture, how to run the tests and who reviews what. Codex needs a working checkout and [GitHub CLI](https://cli.github.com/) (`gh`) with permission to manage labels, push branches, open PRs and request reviews.
+I'd start with one agent and one repo. In `AGENTS.md` I'd explain the architecture, how to run the tests, which changes need a review and who to ask. I'd set up CI/CD to merge and deploy routine changes once the checks pass.
+
+Codex needs a working checkout and [GitHub CLI](https://cli.github.com/) (`gh`) with permission to manage labels, push branches, open PRs and request reviews.
 
 If we run out of issues at 10 in the morning and I add one after lunch, I'd like Codex to pick it up without me having to set the [goal](https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex) again.
 
@@ -83,7 +89,7 @@ Each time you check the queue, look for replies to your questions on GitHub and 
 
 Start a fresh branch from the latest default branch. For a bug, reproduce it with a failing test first. Make the smallest change that solves the issue. Run the relevant checks and try it out against the acceptance criteria.
 
-Once the checks and acceptance criteria pass, push your branch and open a PR against the default branch. Include "Fixes #N" with the actual issue number, what you tested and how to verify the change. Request a review as described in AGENTS.md. Never merge or deploy.
+Once the checks and acceptance criteria pass, push your branch and open a PR against the default branch. Include "Fixes #N" with the actual issue number, what you tested and how to verify the change. Only request a review if AGENTS.md calls for one. Never merge or deploy.
 
 After each PR, check GitHub again. If there are no eligible issues or three or more PRs are waiting for review, report any new PR links and anything waiting on me.
 
