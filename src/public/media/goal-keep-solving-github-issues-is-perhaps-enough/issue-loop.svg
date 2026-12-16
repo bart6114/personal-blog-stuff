@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="492" viewBox="0 0 720 246" role="img" aria-labelledby="title description">
+  <title id="title">One goal, one issue at a time</title>
+  <desc id="description">Your team files GitHub issues. One Codex session runs on its own Mac mini with the command /goal "keep solving issues". It picks up the next issue while your team reviews the pull request.</desc>
+  <style>
+    text { text-anchor: middle; font: 16px ui-monospace, Menlo, Consolas, monospace; fill: #484953 }
+    .who { font-weight: bold; font-size: 19px; fill: #232333 }
+    .again { fill: #465e8f; font-weight: bold }
+    .goal { font-size: 20px; fill: #fff }
+    .command { font-size: 15.5px; font-weight: bold; fill: #b7cd99 }
+    .small-screen { display: none }
+    @media (max-width: 540px) {
+      text { font-size: 23px }
+      .who { font-size: 27px }
+      .large-screen { display: none }
+      .small-screen { display: inline }
+      .goal, .command { font-size: 20px }
+    }
+    .ink { fill: #232333 }
+    .sage { fill: #a6b488 }
+    .slate { fill: #465e8f }
+    .rose { fill: #c78382 }
+    .light { fill: #fff }
+    .steel { fill: #c5cede }
+    .shade { fill: #8699bc }
+  </style>
+
+  <rect width="720" height="246" fill="#fff"/>
+  <g transform="scale(3)" shape-rendering="crispEdges">
+    <defs>
+      <path id="arrow" d="M0 0h11v-2h-2v-2h2v1h2v2h2v1h1v1h-1v1h-2v2h-2v1h-2v-2h2V1H0z"/>
+      <path id="shadow" fill="#232333" opacity=".09" d="M-16 0h32v1h4v1h-4v1h-32V2h-4V1h4z"/>
+    </defs>
+
+    <!-- A new issue can be picked up while the team reviews the PR. -->
+    <g class="slate">
+      <path d="M53 36h7v1h-7z"/>
+      <use href="#arrow" x="59" y="36"/>
+      <use href="#arrow" x="163" y="36"/>
+      <path d="M167 36V9h-1V8h-37V7h38v1h1v28zM71 7v1H32v1h-1v7h-1V8h1V7z"/>
+      <path d="M26 12h2v2h1v1h3v-1h1v-2h2v2h-1v1h-1v1h-1v1h-1v1h-1v-1h-1v-1h-1v-1h-1v-1h-1zM166 35h3v3h-3z"/>
+    </g>
+    <use href="#shadow" x="31" y="53"/>
+    <use href="#shadow" x="120" y="53"/>
+    <use href="#shadow" x="209" y="53"/>
+
+    <!-- Stack of issues -->
+    <g transform="translate(16 21)">
+      <path class="ink" d="M9 0h21v1h1v23h-1v1h-3v3h-1v1h-3v3h-1v1H1v-1H0V9h1V8h3V5h1V4h3V1h1z"/>
+      <path class="shade" d="M10 1h19v1h1v21h-3V5h-1V4H10z"/>
+      <path class="steel" d="M10 1h19v1H10zM29 2h1v18h-1z"/>
+      <path class="rose" d="M6 5h19v1h1v21h-3V14h-1v-2h-2v-2h-2V8H6z"/>
+      <path fill="#fac7aa" d="M6 5h19v1H6zM25 6h1v18h-1z"/>
+      <path class="light" d="M2 9h14v6h6v16h-1v1H2v-1H1V10h1z"/>
+      <path class="steel" d="M17 10h1v2h2v2h-3zM2 30h18V16h2v15H2z"/>
+      <path class="sage" d="M6 12h4v1h1v1h1v4h-1v1h-1v1H6v-1H5v-1H4v-4h1v-1h1z"/>
+      <path class="light" d="M7 14h2v1h1v2H9v1H7v-1H6v-2h1z"/>
+      <path class="ink" d="M7 15h2v2H7zM4 22h14v2H4z"/>
+      <path class="shade" d="M4 26h10v2H4z"/>
+    </g>
+
+    <!-- A single running session and its Mac mini -->
+    <g transform="translate(82 13)">
+      <path class="ink" d="M2 0h72v1h1v1h1v24h-1v1h-1v1H44v2h12v1h1v8h-1v1h-3v1H23v-1h-3v-1h-1v-8h1v-1h12v-2H2v-1H1v-1H0V2h1V1h1z"/>
+      <path class="steel" d="M2 1h72v1h1v24h-1v1H2v-1H1V2h1zM20 32h36v6H20z"/>
+      <path class="light" d="M2 1h71v1H2zM1 2h1v23H1zM21 31h34v1H21zM20 32h1v5H20z"/>
+      <path class="shade" d="M2 26h72v1H2zM33 28h10v2H33zM20 38h36v1H20zM55 32h1v6h-1z"/>
+      <path class="ink" d="M3 3h70v22H3zM23 35h3v1h-3zM28 35h3v1h-3zM33 34h2v2h-2z"/>
+      <path class="slate" d="M3 3h70v1H4v21H3z"/>
+      <path class="sage" d="M51 34h2v2h-2z"/>
+    </g>
+
+    <!-- Two teammates looking over the reviewer's shoulders -->
+    <g transform="translate(181 11)">
+      <path class="ink" d="M5 1h3V0h7v1h3v2h2v3h1v9h-2v3h-2v3h2v2h2v19H0V25h1v-2h1v-2h3v-2H3v-3H1V7h1V4h1V2h2z"/>
+      <path fill="#67515b" d="M6 2h3V1h5v1h3v2h2v4h-5V6h-2v2H9v2H6v5H4v-2H2V7h1V5h1V3h2z"/>
+      <path fill="#b7795e" d="M12 7h2v1h3v2h1v6h-2v2h-2v2h-1v3H8v-4H6v-3H4v-3h2v1h1v-4h3V9h2z"/>
+      <path class="ink" d="M10 11h1v3h-1zM15 11h1v3h-1zM12 16h3v1h-3z"/>
+      <path class="sage" d="M5 21h2v2h2v1h5v-2h3v2h2v17H1V25h1v-2h3z"/>
+      <path fill="#768660" d="M1 39h4V28h1v13H1z"/>
+    </g>
+    <g transform="translate(212 11)">
+      <path class="ink" d="M6 1h10v1h3v2h2v3h1v11h1v5h-2v2h3v3h1v15H0V22h2v-3H0V7h1V5h1V3h2V2h2z"/>
+      <path fill="#9c5e4d" d="M6 2h10v1h3v2h1v3h1v10h1v4h-5v-3h-2V9h-3V7h-2v1H6v2H2V6h1V4h3z"/>
+      <path fill="#db946f" d="M6 3h7v1H7v1H5v1H4V4h2z"/>
+      <path fill="#fac7aa" d="M10 8h2v1h1v1h2v4h2v-1h1v3h-2v2h-2v4h-1v2H9v-4H6v-2H4v-2H3v-5h3v-1h3V9h1z"/>
+      <path class="ink" d="M6 12h1v3H6zM11 12h1v3h-1zM8 17h3v1H8z"/>
+      <path class="slate" d="M14 22h3v1h2v2h2v1h2v3h1v13H4V25h8v-1h2z"/>
+      <path class="shade" d="M15 22h2v1h2v2h2v1h-3v-2h-3z"/>
+    </g>
+    <g transform="translate(193 17)">
+      <path class="ink" d="M9 2h9v1h3v2h2v2h1v5h1v5h-1v2h-2v2h-2v1h3v1h2v2h2v10h-2v2H1v-1H0v-8h1v-3h2v-2h3v-1h3v-2H7v-2H5v-2H4V9h1V6h2V4h2z"/>
+      <path fill="#836858" d="M10 3h8v1h3v2h1v2h1v3h-3v-1h-2V9h-3v1h-2v2h-3v2H8v-2H6v2H5V9h1V7h2V5h2z"/>
+      <path fill="#b49072" d="M10 4h6v1h-5v1H9v1H8V5h2z"/>
+      <path fill="#fac7aa" d="M15 10h3v1h2v1h2v6h-1v2h-2v2h-2v3h-6v-4H9v-3H7v-1H6v-4h2v2h2v-2h3v-2h2z"/>
+      <path fill="#dd9c80" d="M11 20h3v1h5v1h-2v1h-6zM7 14h1v2H7z"/>
+      <path class="ink" d="M9 13h3v-1h6v1h1v-1h5v5h-1v1h-3v-1h-1v-3h-1v3h-1v1h-4v-1h-1v-3H9z"/>
+      <path class="light" d="M13 13h4v4h-4zM20 13h3v4h-3z"/>
+      <path class="ink" d="M15 14h1v2h-1zM21 14h1v2h-1zM16 19h3v1h-3z"/>
+      <path class="rose" d="M6 23h4v1h1v1h2v1h4v-1h1v-2h3v1h2v2h2v9H1v-6h1v-3h2v-2h2z"/>
+      <path fill="#a45b62" d="M1 33h5v-4h1v6H1zM8 23h2v1h1v1h2v1h-3v-1H8z"/>
+      <path class="ink" d="M15 24h20v6h-1v5h2v2H7v-3h6v-5h1v-4h1z"/>
+      <path class="shade" d="M16 25h18v5h-1v4H14v-5h1v-3h1z"/>
+      <path class="steel" d="M16 25h18v1H16zM8 35h25v1H8z"/>
+      <path class="light" d="M23 28h3v1h1v2h-1v1h-3v-1h-1v-2h1z"/>
+    </g>
+    <g transform="translate(179 1)">
+      <path class="ink" d="M28 0h12v1h1v1h1v9h-1v1h-1v1h-8v1h-2v1h-2v-3h-1v-1h-1V2h1V1h1z"/>
+      <path class="sage" d="M28 1h12v1h1v9h-1v1h-9v1h-2v-2h-2V2h1z"/>
+      <path class="ink" d="M29 6h2v1h1v1h1V7h1V6h1V5h1V4h1V3h2v2h-1v1h-1v1h-1v1h-1v1h-1v1h-3V9h-1V8h-1z"/>
+    </g>
+  </g>
+  <g class="large-screen">
+    <text class="goal" x="360" y="76">/goal</text>
+    <text class="command" x="360" y="101">"keep solving issues"</text>
+  </g>
+  <g class="small-screen">
+    <text class="goal" x="360" y="68">/goal</text>
+    <text class="command" x="360" y="88">"keep solving<tspan x="360" dy="20"> issues"</tspan></text>
+  </g>
+  <text class="again" x="300" y="29">next issue</text>
+  <g class="labels">
+    <text class="who" x="93" y="196">Your team</text>
+    <text x="93" y="225">files issues</text>
+    <text class="who" x="360" y="196">Codex session</text>
+    <text x="360" y="225">on its own Mac mini</text>
+    <text class="who" x="627" y="196">Your team</text>
+    <text x="627" y="225">reviews PRs</text>
+  </g>
+</svg>

@@ -89,42 +89,47 @@ const jsonLd = type === "article"
     <Footer />
     {duck && <PageDuck />}
     <script is:inline>
-      const copyCode = async (text) => {
-        if (!navigator.clipboard?.writeText) throw new Error("Clipboard unavailable");
-        await navigator.clipboard.writeText(text);
+      const copyStates = {
+        copy: ["Copy", "M8 8h10v10H8z M5 13H2V2h11v3"],
+        copied: ["Copied", "M3 10l5 5 9-10"],
+        failed: ["Failed", "M4 4l12 12M16 4L4 16"]
       };
 
       document.querySelectorAll("pre > code").forEach((code) => {
         const pre = code.parentElement;
-        if (!pre || pre.querySelector(":scope > .code-copy-button")) return;
+        if (!pre || pre.closest(".code-block")) return;
 
         const button = document.createElement("button");
         button.type = "button";
         button.className = "code-copy-button";
-        button.textContent = "copy";
-        button.setAttribute("aria-label", "Copy code block");
+        button.setAttribute("aria-live", "polite");
+        button.innerHTML = '<svg aria-hidden="true" width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path/></svg><span></span>';
+        const icon = button.querySelector("path");
+        const text = button.querySelector("span");
+        const setState = (state) => {
+          const [label, path] = copyStates[state];
+          button.dataset.state = state;
+          text.textContent = label;
+          icon.setAttribute("d", path);
+        };
+        setState("copy");
 
+        let reset;
         button.addEventListener("click", async () => {
+          window.clearTimeout(reset);
           try {
-            await copyCode(code.textContent ?? "");
-            button.textContent = "copied";
-            button.dataset.state = "copied";
-            button.setAttribute("aria-label", "Code copied");
+            await navigator.clipboard.writeText(code.textContent ?? "");
+            setState("copied");
           } catch {
-            button.textContent = "failed";
-            button.dataset.state = "failed";
-            button.setAttribute("aria-label", "Copy failed");
+            setState("failed");
           }
-
-          window.setTimeout(() => {
-            button.textContent = "copy";
-            delete button.dataset.state;
-            button.setAttribute("aria-label", "Copy code block");
-          }, 1800);
+          reset = window.setTimeout(() => setState("copy"), 1800);
         });
 
-        pre.classList.add("has-copy-button");
-        pre.append(button);
+        const block = document.createElement("div");
+        block.className = "code-block";
+        pre.before(block);
+        block.append(pre, button);
       });
     </script>
     <script is:inline data-goatcounter="https://bartsspace.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

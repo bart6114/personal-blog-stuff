@@ -4,13 +4,12 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import * as cheerio from "cheerio";
 import { XMLParser } from "fast-xml-parser";
-import { parse as parseYaml } from "yaml";
 import { imageMetadata } from "astro/assets/utils";
+import { readBlogPosts, unpublishedMedia } from "./blog-posts.mjs";
 
 const scriptDir = dirname(fileURLToPath(import.meta.url));
 const projectDir = dirname(scriptDir);
 const repoDir = dirname(projectDir);
-const blogDir = join(repoDir, "content", "blog");
 const scratchpadDir = join(repoDir, "content", "scratchpad");
 const distDir = join(projectDir, "dist");
 const manifest = JSON.parse(await readFile(join(scriptDir, "bear-import-manifest.json"), "utf8"));
@@ -30,13 +29,6 @@ const structureSnapshot = (root, $) => ({
   listItems: root.find("li").length
 });
 
-function parseMarkdown(source, filename) {
-  const match = source.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
-  if (!match) throw new Error(`${filename}: missing YAML frontmatter`);
-  return { data: parseYaml(match[1]), body: match[2] };
-}
-
-const blogFiles = (await readdir(blogDir)).filter((name) => name.endsWith(".md")).sort();
 const scratchpadFiles = (await readdir(scratchpadDir)).filter((name) => name.endsWith(".md")).sort();
 if (scratchpadFiles.length < 8) throw new Error(`Expected at least 8 scratchpad files, found ${scratchpadFiles.length}`);
 if (!manifest.posts.length || manifest.postCount !== manifest.posts.length) throw new Error("Import manifest post count is invalid");
@@ -46,9 +38,8 @@ const publishedPosts = [];
 const draftPosts = [];
 const scheduledPosts = [];
 const verificationTime = Date.now();
-for (const filename of blogFiles) {
-  const source = await readFile(join(blogDir, filename), "utf8");
-  const post = parseMarkdown(source, filename);
+for await (const post of readBlogPosts()) {
+  const { filename, source } = post;
   const expectedSlug = filename.replace(/\.md$/, "");
   for (const key of ["title", "description", "slug", "draft", "tags"]) {
     if (!(key in post.data)) throw new Error(`${filename}: missing ${key}`);
@@ -114,6 +105,10 @@ if (distExists) {
         }
       }
     }
+  }
+  const unpublished = new Set([...draftPosts, ...scheduledPosts].map((post) => post.data.slug));
+  for await (const path of unpublishedMedia(distDir, unpublished)) {
+    throw new Error(`Unpublished media leaked into dist: ${path}`);
   }
   for (const post of [...draftPosts, ...scheduledPosts]) {
     try {

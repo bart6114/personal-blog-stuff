@@ -1,7 +1,21 @@
+import { rm } from "node:fs/promises";
+import { fileURLToPath } from "node:url";
 import { defineConfig } from "astro/config";
 import llmsTxt from "@alexcarol/astro-llms-txt";
 import { satteri } from "@astrojs/markdown-satteri";
 import sitemap from "@astrojs/sitemap";
+import { readBlogPosts, unpublishedMedia } from "./scripts/blog-posts.mjs";
+
+async function excludeUnpublishedMedia({ dir, pages }) {
+  const published = new Set(pages.map(({ pathname }) => pathname.replace(/^\/|\/$/g, "")));
+  const unpublished = new Set();
+  for await (const { data: { slug } } of readBlogPosts()) {
+    if (!published.has(slug)) unpublished.add(slug);
+  }
+  for await (const path of unpublishedMedia(fileURLToPath(dir), unpublished)) {
+    await rm(path, { recursive: true });
+  }
+}
 
 export default defineConfig({
   site: "https://barts.space",
@@ -15,6 +29,7 @@ export default defineConfig({
     breakpoints: [360, 540, 720, 1080, 1440]
   },
   markdown: {
+    shikiConfig: { theme: "css-variables" },
     processor: satteri({
       features: {
         gfm: false,
@@ -26,6 +41,7 @@ export default defineConfig({
     format: "directory"
   },
   integrations: [
+    { name: "blog-media", hooks: { "astro:build:done": excludeUnpublishedMedia } },
     llmsTxt({
       name: "barts.space",
       excludedPaths: ["404", "blog", "subscribe", "quackalicious"]

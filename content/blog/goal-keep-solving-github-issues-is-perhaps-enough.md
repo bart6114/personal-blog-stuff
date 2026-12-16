@@ -1,0 +1,105 @@
+---
+title: "`/goal keep solving github issues` is perhaps enough"
+description: "Could a single Mac mini running Codex with one long-term goal serve as an AI-native software factory for a whole team?"
+slug: "goal-keep-solving-github-issues-is-perhaps-enough"
+draft: true
+tags: []
+---
+
+I've been using Astra 6.3 quite a bit in goal mode lately and it's honestly blowing my mind. Somewhat ironically, one of the things I used it for was a major refactor of an AI-native SDLC studio I'm tinkering with.
+
+<figure class="article-image">
+  <a href="/media/goal-keep-solving-github-issues-is-perhaps-enough/studio-issue-review.png"><img src="/media/goal-keep-solving-github-issues-is-perhaps-enough/studio-issue-review.png" alt="Project board with a question about a Markdown export and the review panel open for a keyboard focus fix." /></a>
+  <figcaption>The project board in the SDLC studio I'm tinkering with.</figcaption>
+</figure>
+
+How do I make the studio generic enough for most development teams to adopt, while keeping the mental model as simple as possible for the developer using it?
+
+While nibbling away at this problem over a few too many coffees, I started wondering how little of the studio I'd actually need.
+
+What if I just ran Codex on a Mac mini and gave it one long-term goal?
+
+```text
+/goal keep solving github issues
+```
+
+Give it access to the repository, the documentation, the logs and whatever else you use to develop and debug your application. Make sure it can actually run the thing. It picks up an issue, implements the change, tries it out, runs the tests, opens a pull request and moves on to the next issue.
+
+<figure class="article-image">
+  <img src="/media/goal-keep-solving-github-issues-is-perhaps-enough/issue-loop.svg" width="720" height="246" alt="Your team files GitHub issues. One Codex session runs on its own Mac mini with the command /goal “keep solving issues”. While your team reviews each pull request, Codex picks up the next issue." />
+</figure>
+
+The interesting bit for me is *keep*. Say I log a bug tomorrow and we decide it's worth fixing. Why would I have to go back to Codex and ask it to fix that one as well?
+
+I built a large part of [leuven.site](https://leuven.site/) this way.<sup><a href="#note-leuven" id="ref-leuven" data-footnote-ref aria-label="Footnote 1" role="doc-noteref">1</a></sup>
+
+<figure class="article-image">
+  <a href="/media/goal-keep-solving-github-issues-is-perhaps-enough/leuven-grote-markt.jpg"><img src="/media/goal-keep-solving-github-issues-is-perhaps-enough/leuven-grote-markt.jpg" alt="A 3D view of Leuven's Grote Markt on leuven.site, looking across the rooftops towards the town hall." /></a>
+  <figcaption>Leuven's Grote Markt, with Sint-Pieterskerk in the foreground.</figcaption>
+</figure>
+
+Could that one Mac mini, running Codex with that goal active, serve as an AI-native software factory for a whole team?
+
+You'd obviously have to tweak a few things to get this to work for your team.
+
+- Only let the agent pick up well-defined issues that add value and fit with where you want to take the product.
+- Give it clear guidelines on architecture and coding conventions.
+- If a change is complex or could have a big impact, have it run the plan by you first.
+- Make it easy to review a PR or assign it to someone else.
+- Be prepared to live with the occasional minor regression. Catch it quickly and have the agent add a test so you don't ship the same bug twice.
+- Perhaps have the agent stop picking up new issues once you have X PRs waiting for review and start again when you're below that limit.
+
+If you can keep up with the reviews, scaling this should be fairly straightforward. Just add another Mac mini running Codex (or whatever physical or virtual machine you fancy). You'd want to make sure they don't both pick up the same issue.
+
+Some of this will probably require a bit of custom tooling. You could create a GitHub issue for that as well.
+
+> Whenever a PR fixes a bug, have CI deploy a preview. Post the link in the original issue and ask whoever reported the bug to try out the fix. Run our PR review skill and link to the report from the PR.
+
+Say I reported that my new delivery address disappears as soon as I refresh the page. I can try that again in the preview.
+
+The report groups related code changes by what they do. A developer reviewing the PR can expand “Change delivery address” and follow the change from the form through the API to the database, with the relevant tests alongside it. At that point I'd quite like to know where they're going to ship the order I placed yesterday.
+
+I suspect I'd spend quite a bit more time figuring out how to make this configurable for everyone than it would take you to have Codex set it up for your team.
+
+As someone trying to move the product forward,<sup><a href="#note-roles" id="ref-roles" data-footnote-ref aria-label="Footnote 2" role="doc-noteref">2</a></sup> I'd be creating issues, answering questions and reviewing changes. All of which I can do in GitHub.<sup><a href="#note-input" id="ref-input" data-footnote-ref aria-label="Footnote 3" role="doc-noteref">3</a></sup>
+
+Perhaps that's enough. With this setup, you basically have a virtual teammate who never gets tired.
+
+## How I'd actually get this show on the road
+
+I'd start with one agent and one repo. In `AGENTS.md` I'd explain the architecture, how to run the tests and who reviews what. Codex needs a working checkout and [GitHub CLI](https://cli.github.com/) (`gh`) with permission to manage labels, push branches, open PRs and request reviews.
+
+If we run out of issues at 10 in the morning and I add one after lunch, I'd like Codex to pick it up without me having to set the [goal](https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex) again.
+
+<pre style="white-space: pre-wrap"><code>/goal Keep solving GitHub issues in this repo, one at a time. Follow AGENTS.md.
+
+Before starting work, use gh to check the open issues and PRs. If fewer than three PRs are waiting for review, pick the oldest open issue with no assignee, linked PR or blocked label.
+
+If the expected behaviour is unclear, ask for clarification. For complex or high-impact changes, get the maintainer's approval on a short plan before coding.
+
+When you need input, add the blocked label to the issue. Create the label if it doesn't exist. Send the issue link and your question or plan to the Slack or Telegram contact in AGENTS.md, or ask here. Move on to the next eligible issue.
+
+Each time you check the queue, look for replies to your questions on GitHub and wherever you asked. Once you have the answer or approval you need, remove the blocked label you added and put the issue back in the queue.
+
+Start a fresh branch from the latest default branch. For a bug, reproduce it with a failing test first. Make the smallest change that solves the issue. Run the relevant checks and try it out against the acceptance criteria.
+
+Once the checks and acceptance criteria pass, push your branch and open a PR against the default branch. Include "Fixes #N" with the actual issue number, what you tested and how to verify the change. Request a review as described in AGENTS.md. Never merge or deploy.
+
+After each PR, check GitHub again. If there are no eligible issues or three or more PRs are waiting for review, report any new PR links and anything waiting on me.
+
+Keep the goal active. While idle, check every 15 minutes for new issues, replies and changes to the review queue. Stay quiet if nothing has changed. Resume work as soon as an eligible issue is available and fewer than three PRs are waiting for review.</code></pre>
+
+<section data-footnotes role="doc-endnotes" aria-label="Footnotes">
+  <h2>Footnotes</h2>
+  <ol>
+    <li id="note-leuven" role="doc-endnote">
+      <p>The original took a bit longer to build. In its defence, you can get a beer there. <a href="#ref-leuven" data-footnote-backref aria-label="Back to reference 1" role="doc-backlink">↩</a></p>
+    </li>
+    <li id="note-roles" role="doc-endnote">
+      <p>That could be a developer, a product manager, an analyst, etc. <a href="#ref-roles" data-footnote-backref aria-label="Back to reference 2" role="doc-backlink">↩</a></p>
+    </li>
+    <li id="note-input" role="doc-endnote">
+      <p>To be fair, I don't particularly like going back and forth with an agent in GitHub issue comments. It's sloooow and intransparent. I'd probably hook the agent up to Slack or Telegram so it can ping the right person and get an answer straight away. <a href="#ref-input" data-footnote-backref aria-label="Back to reference 3" role="doc-backlink">↩</a></p>
+    </li>
+  </ol>
+</section>

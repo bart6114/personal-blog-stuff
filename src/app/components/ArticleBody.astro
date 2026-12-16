@@ -1,6 +1,7 @@
 ---
 import { optimizeArticleImages } from "../lib/images";
 import type { CollectionEntry } from "astro:content";
+import ImageViewer from "./ImageViewer.astro";
 import RouteStory from "./RouteStory.astro";
 
 interface Props { route?: CollectionEntry<"blog">["data"]["route"] }
@@ -21,6 +22,7 @@ const after = position ? html.slice(position.index + position[0].length) : html;
   {route && <RouteStory route={route} />}
   <Fragment set:html={after} />
 </div>
+{html.includes("<img ") && <ImageViewer />}
 
 <script>
   const wideScreen = window.matchMedia("(min-width: 1280px)");

@@ -1,0 +1,112 @@
+<dialog class="image-viewer" aria-label="Enlarged image">
+  <div class="controls">
+    <a target="_blank" rel="noopener">Full size ↗</a>
+    <button type="button" aria-label="Close image">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M5 5l14 14M19 5L5 19" />
+      </svg>
+    </button>
+  </div>
+  <img alt="" />
+</dialog>
+
+<script>
+  const viewer = document.querySelector<HTMLDialogElement>(".image-viewer");
+  if (viewer && typeof viewer.showModal === "function") {
+    const photo = viewer.querySelector("img")!;
+    const original = viewer.querySelector("a")!;
+    const close = viewer.querySelector("button")!;
+
+    document.querySelectorAll<HTMLImageElement>(".article-body img").forEach((image) => {
+      const source = image.dataset.originalSrc || image.getAttribute("src");
+      if (!source?.startsWith("/media/") || image.closest("button")) return;
+      let link = image.closest("a");
+      // Keep images linking to a project or another article navigable.
+      if (link && link.getAttribute("href") !== source) return;
+      if (!link) {
+        const media = image.closest("picture") ?? image;
+        link = document.createElement("a");
+        link.href = source;
+        media.before(link);
+        link.append(media);
+      }
+      link.setAttribute("aria-haspopup", "dialog");
+      link.addEventListener("click", (event) => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+        event.preventDefault();
+        photo.alt = image.alt;
+        photo.src = original.href = source;
+        viewer.showModal();
+        close.focus();
+      });
+    });
+
+    viewer.addEventListener("click", (event) => {
+      if (event.target !== original) viewer.close();
+    });
+    viewer.addEventListener("close", () => photo.removeAttribute("src"));
+  }
+</script>
+
+<style>
+  :global(html:has(.image-viewer[open])) {
+    overflow: hidden;
+  }
+
+  .image-viewer {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 3.5rem clamp(0.5rem, 2vw, 2rem);
+    border: 0;
+    background: transparent;
+    color: var(--background);
+    cursor: zoom-out;
+  }
+
+  .image-viewer[open] {
+    display: grid;
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+    place-items: center;
+  }
+
+  .image-viewer::backdrop {
+    background: color-mix(in srgb, var(--text) 94%, transparent);
+  }
+
+  img {
+    max-height: 100%;
+    background: var(--background);
+  }
+
+  .controls {
+    position: absolute;
+    inset: 0.375rem 0.75rem auto auto;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  a, button {
+    display: grid;
+    place-items: center;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0;
+    background: none;
+    border: 0;
+    color: inherit;
+    cursor: pointer;
+  }
+
+  a:hover, button:hover {
+    color: var(--link-accent);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--link-accent);
+    outline-offset: 1px;
+  }
+</style>
