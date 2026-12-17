@@ -8,6 +8,8 @@ tags: []
 
 I've been using Astra 6.3 quite a bit in goal mode lately and it's been very impressive. Somewhat ironically, one of the things I used it for was a major refactor of an AI-native SDLC studio I'm tinkering with.<sup><a href="#note-studio" id="ref-studio" data-footnote-ref aria-label="Footnote 1" role="doc-noteref">1</a></sup>
 
+The idea is to give the whole team one place to work with agents throughout the software development lifecycle (SDLC). The *AI-native* bit, to me, is that once we've decided what's worth building, the agents get on with it. They rope in the right person when they need a decision or a second pair of eyes.
+
 A question I've been working on is “How do I make the studio generic enough for most development teams to adopt, while keeping the mental model as simple as possible for the developer using it?”
 
 I've been nibbling away at this problem over a few too many coffees. Given how good long-running Codex sessions have become, I started wondering how little of the studio I'd actually need.
@@ -96,7 +98,7 @@ Keep the goal active. While idle, check every 15 minutes for new issues, replies
   <h2>Footnotes</h2>
   <ol>
     <li id="note-studio" role="doc-endnote">
-      <p>Here's the project board in the SDLC studio. <a href="#ref-studio" data-footnote-backref aria-label="Back to reference 1" role="doc-backlink">↩</a></p>
+      <p>On the studio's project board, one of the agents is asking whether to include the original images in a Markdown export. <a href="#ref-studio" data-footnote-backref aria-label="Back to reference 1" role="doc-backlink">↩</a></p>
       <figure class="article-image">
         <a href="/media/goal-keep-solving-github-issues-is-perhaps-enough/studio-issue-review.png"><img src="/media/goal-keep-solving-github-issues-is-perhaps-enough/studio-issue-review.png" alt="Project board with a question about a Markdown export and the review panel open for a keyboard focus fix." /></a>
       </figure>
