@@ -44,7 +44,7 @@ Could that one machine, running Codex with that goal active, serve as an AI-nati
 
 You'd obviously have to tweak a few things to get this to work for your team.
 
-- Let the agent pick up only one issue at a time.
+- Let the agent pick up only one issue at a time. (Debatable, but let's assume this for the time being.)
 - Only let the agent pick up well-defined issues that add value and fit with where you want to take the product.
 - Give it clear guidelines on architecture and coding conventions.
 - If a change is complex or could have a big impact, have it run the plan by you first.
