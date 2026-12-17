@@ -19,6 +19,19 @@ This repository contains two separate websites plus their source content. Keep t
 - The live Bear version was authoritative during the initial migration. After the production cutover, the repository is authoritative.
 - Do not include or deploy `stuff-site/` when working on barts.space.
 
+### Local previews with Codex annotations
+
+Start the server from the Codex chat that should receive annotations. Run these commands from the repository root with Node 24 (if using nvm, run `nvm use` after `cd src`).
+
+```sh
+cd src
+npm run dev:drafts -- --host 127.0.0.1 --port 4322 --background
+```
+
+Open `http://127.0.0.1:4322/<slug>/` using the article's frontmatter slug. Select text, choose **Annotate** and verify the chat name before sending. Use `npm run dev` with the same flags for a preview that excludes drafts.
+
+The server inherits `CODEX_THREAD_ID` at startup and uses the local Codex app-server daemon. Never hard-code a thread ID. If **Copy for Codex** appears instead of **Send to Codex**, check that the daemon is running and the server was started in the intended chat. To switch chats, run `npm exec -- astro dev stop` from `src/` and start the server again from the new chat.
+
 ### Default colors and illustration style
 
 The previous illustrated avatar established the barts.space palette. Keep these colors as the defaults when replacing artwork or extending the page; a new photo or avatar must not redefine the site's colors. These guidelines apply to `src/` only.
