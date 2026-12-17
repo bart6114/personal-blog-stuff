@@ -23,13 +23,13 @@ What if I just ran Codex on a dedicated machine<sup><a href="#note-machine" id="
 /goal keep solving github issues
 ```
 
-Give it access to the repository, the documentation, the logs and whatever else you use to develop and debug your application. Make sure it can actually run the thing. It picks up an issue, implements the change, tries it out, runs the tests, opens a pull request and moves on to the next issue.<sup><a href="#note-jira" id="ref-jira" data-footnote-ref aria-label="Footnote 2" role="doc-noteref">2</a></sup>
+Give it access to the repository, the documentation, the logs and whatever else you use to develop and debug your application. Make sure it can actually run the thing. It picks up an issue, implements the change, tries it out, runs the tests, opens a pull request and moves on to the next issue.
 
 <figure class="article-image">
   <img src="/media/goal-keep-solving-github-issues-is-perhaps-enough/issue-loop.svg" width="720" height="400" alt="Your team talks to customers and files GitHub issues. One Codex session on its own Mac mini runs /goal “keep solving issues”. It asks for input as needed, opens a PR and picks up the next issue. The team reviews PRs that need human validation. CI/CD tests and deploys changes. Customer feedback helps the team decide what to build next." />
 </figure>
 
-That little word *keep* used to involve quite a bit of plumbing. You had to keep track of where the agent left off and figure out what context to pass along to the next session.
+That little word *keep* used to involve quite a bit of plumbing. You had to keep track of where the agent left off and figure out what context to pass along to the next session.<sup><a href="#note-jira" id="ref-jira" data-footnote-ref aria-label="Footnote 2" role="doc-noteref">2</a></sup>
 
 Codex has got so good at working for long stretches and managing its own context that you can get surprisingly far with a single session, a few skills and the right instructions.
 
@@ -109,7 +109,7 @@ Keep the goal active. While idle, check every 15 minutes for new issues, replies
       <p>A Mac mini, a VM with a rich desktop environment, whatever you fancy. <a href="#ref-machine" data-footnote-backref aria-label="Back to reference 1" role="doc-backlink">↩</a></p>
     </li>
     <li id="note-jira" role="doc-endnote">
-      <p>At most companies, that last sentence used to translate into a Jira ticket to configure Jira. You really didn't want to pick that one up. <a href="#ref-jira" data-footnote-backref aria-label="Back to reference 2" role="doc-backlink">↩</a></p>
+      <p>At most companies, setting up the workflow in that diagram used to involve a Jira ticket to configure Jira. You really didn't want to pick that one up. <a href="#ref-jira" data-footnote-backref aria-label="Back to reference 2" role="doc-backlink">↩</a></p>
     </li>
     <li id="note-process" role="doc-endnote">
       <p>In other words, you need a mature software development process. <a href="#ref-process" data-footnote-backref aria-label="Back to reference 3" role="doc-backlink">↩</a></p>
