@@ -2,7 +2,8 @@
 title: "`/goal keep solving github issues` is perhaps enough"
 description: "Could one dedicated machine running Codex with one long-term goal serve as an AI-native software factory for a whole team?"
 slug: "goal-keep-solving-github-issues-is-perhaps-enough"
-draft: true
+publishedAt: "2026-12-18T06:00:00+01:00"
+draft: false
 tags: []
 ---
 
