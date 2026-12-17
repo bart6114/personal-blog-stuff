@@ -26,7 +26,7 @@ What if I just ran Codex on a Mac mini and gave it one long-term goal?
 Give it access to the repository, the documentation, the logs and whatever else you use to develop and debug your application. Make sure it can actually run the thing. It picks up an issue, implements the change, tries it out, runs the tests, opens a pull request and moves on to the next issue.
 
 <figure class="article-image">
-  <img src="/media/goal-keep-solving-github-issues-is-perhaps-enough/issue-loop.svg" width="720" height="552" alt="Your team talks to customers and files GitHub issues. One Codex session on its own Mac mini runs /goal “keep solving issues”. It asks for input as needed, opens a PR and picks up the next issue. The team reviews PRs that need human validation. CI/CD tests and deploys changes. Customer feedback helps the team decide what to build next." />
+  <img src="/media/goal-keep-solving-github-issues-is-perhaps-enough/issue-loop.svg" width="720" height="400" alt="Your team talks to customers and files GitHub issues. One Codex session on its own Mac mini runs /goal “keep solving issues”. It asks for input as needed, opens a PR and picks up the next issue. The team reviews PRs that need human validation. CI/CD tests and deploys changes. Customer feedback helps the team decide what to build next." />
 </figure>
 
 The interesting bit for me is *keep*. Say I log a bug tomorrow and we decide it's worth fixing. Why would I have to go back to Codex and ask it to fix that one as well?

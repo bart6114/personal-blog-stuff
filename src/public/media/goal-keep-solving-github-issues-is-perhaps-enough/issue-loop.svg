@@ -1,20 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1104" viewBox="0 -6 720 552" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="800" viewBox="0 0 720 400" role="img" aria-labelledby="title description">
   <title id="title">An AI-native software factory</title>
   <desc id="description">Your team talks to customers and files GitHub issues. A Codex session on its own Mac mini runs /goal "keep solving issues". It asks for input when needed, opens a pull request and picks up the next issue. The team can review the pull request before CI/CD deploys the change. Customer feedback starts the next conversation.</desc>
   <style>
-    text { text-anchor: middle; font: 16px ui-monospace, Menlo, Consolas, monospace; fill: #484953 }
-    .who { font-weight: bold; font-size: 19px; fill: #232333 }
-    .label { fill: #465e8f; font-weight: bold }
-    .review { fill: #836858; font-weight: bold }
-    .goal { font-size: 20px; fill: #fff }
-    .command { font-size: 15.5px; font-weight: bold; fill: #b7cd99 }
-    .small-screen { display: none }
-    @media (max-width: 540px) {
-      text { font-size: 21px }
-      .who { font-size: 24px }
-      .large-screen { display: none }
-      .small-screen { display: inline }
-      .goal, .command { font-size: 20px }
+    text { text-anchor: middle; font: bold 19px ui-monospace, Menlo, Consolas, monospace; fill: #232333 }
+    .note { font-weight: normal; font-size: 16px; fill: #484953 }
+    .flow { font-size: 16px; fill: #465e8f }
+    .optional { font-size: 16px; fill: #836858 }
+    .goal { font-size: 17px; fill: #fff }
+    .command { font-size: 15px; fill: #b7cd99 }
+    @media (max-width: 560px) {
+      text { font-size: 23px }
+      .flow, .optional, .note { font-size: 21px }
     }
     .ink { fill: #232333 }
     .sage { fill: #a6b488 }
@@ -25,50 +21,44 @@
     .shade { fill: #8699bc }
   </style>
 
-  <rect y="-6" width="720" height="552" fill="#fff"/>
-  <g transform="scale(3)" shape-rendering="crispEdges">
+  <rect width="720" height="400" fill="#fff"/>
+
+  <!-- Solid arrows carry the work from the issue queue to customers and back. -->
+  <g shape-rendering="crispEdges">
     <defs>
-      <path id="tip" d="M0 0h-1v-1h-2v-2h-2v-1h-2v2h2v1h1v3h-1v1h-2v2h2V4h2V2h2V1h1z"/>
-      <g id="arrow">
-        <path d="M0 0h16v1H0z"/>
-        <use href="#tip" x="19"/>
-      </g>
-      <path id="shadow" fill="#232333" opacity=".09" d="M-16 0h32v1h4v1h-4v1h-32V2h-4V1h4z"/>
+      <path id="tip" d="M0 -2h-4v-3h-3v-3h-5v4h4v3h3v2h-3v3h-4v4h5V5h3V2h4z"/>
       <path id="spark" d="M0 -3h1v2h1v1h2v1H2v1H1v2H0V2h-1V1h-2V0h2v-1h1z"/>
     </defs>
-
-    <!-- The inner loop can continue while CI runs. -->
     <g class="slate">
-      <use href="#arrow" x="57" y="36"/>
-      <use href="#arrow" x="163" y="36"/>
-      <path d="M164 36V9h-1V8h-34V7h35v1h1v28zM71 7v1H37v1h-1v7h-1V8h1V7zM163 35h3v3h-3z"/>
-      <use href="#tip" transform="translate(36 18) rotate(90)"/>
-
-      <!-- Deploy to customers, learn from them, then file new issues. -->
-      <use href="#arrow" transform="translate(205 80) rotate(90)"/>
-      <use href="#arrow" transform="translate(177 124) rotate(180)"/>
-      <use href="#arrow" transform="translate(84 124) rotate(180)"/>
-      <use href="#arrow" transform="translate(35 99) rotate(-90)"/>
+      <path d="M160 79h94v3H160zM468 79h90v3H468z"/>
+      <use href="#tip" transform="translate(256 81)"/>
+      <use href="#tip" transform="translate(560 81)"/>
+      <path d="M500 81V20H383v-3h120v64zM213 17v3H106v24h-3V17zM498 77h7v7h-7z"/>
+      <use href="#tip" transform="translate(104 47) rotate(90)"/>
+      <path d="M103 182h3v80h-3zM614 180h3v80h-3z"/>
+      <use href="#tip" transform="translate(104 179) rotate(-90)"/>
+      <use href="#tip" transform="translate(616 264) rotate(90)"/>
     </g>
 
-    <!-- Team input is optional and separate from the deployment path. -->
+    <!-- The team can give Codex input or review a PR when needed. -->
     <g fill="#836858">
-      <use href="#tip" transform="translate(119 80) rotate(-90)"/>
-      <path d="M120 85v2h-1v-2zM120 89v2h-1v-2zM120 93v2h-1v-2z"/>
-      <use href="#tip" transform="translate(120 100) rotate(90)"/>
-      <!-- A PR can go to the team for review while Codex moves on. -->
-      <path d="M164.5 38V81M164.5 90v2.5h-30V97" stroke="#836858" stroke-dasharray="2 2" fill="none"/>
-      <use href="#tip" transform="translate(135 101) rotate(90)"/>
+      <path d="M143 262V224H501V88M360 224V197"
+            stroke="#836858" stroke-width="2.5" stroke-dasharray="6 6" fill="none"/>
+      <use href="#tip" transform="translate(360 194) rotate(-90)"/>
+      <use href="#tip" transform="translate(143 266) rotate(90)"/>
     </g>
-    <use href="#shadow" x="36" y="53"/>
-    <use href="#shadow" x="120" y="53"/>
-    <use href="#shadow" x="204" y="53"/>
-    <use href="#shadow" x="36" y="145"/>
-    <use href="#shadow" x="120" y="145"/>
-    <use href="#shadow" x="204" y="145"/>
 
+    <!-- The team talks to customers and hears how the change worked out. -->
+    <g class="slate">
+      <path d="M186 324h356v3H186z"/>
+      <use href="#tip" transform="translate(544 325)"/>
+      <use href="#tip" transform="translate(184 325) rotate(180)"/>
+    </g>
+  </g>
+
+  <g shape-rendering="crispEdges" transform="scale(2)">
     <!-- Stack of issues -->
-    <g transform="translate(21 21)">
+    <g transform="translate(37 27)">
       <path class="ink" d="M9 0h21v1h1v23h-1v1h-3v3h-1v1h-3v3h-1v1H1v-1H0V9h1V8h3V5h1V4h3V1h1z"/>
       <path class="shade" d="M10 1h19v1h1v21h-3V5h-1V4H10z"/>
       <path class="steel" d="M10 1h19v1H10zM29 2h1v18h-1z"/>
@@ -83,7 +73,7 @@
     </g>
 
     <!-- A single running session and its Mac mini -->
-    <g transform="translate(82 13)">
+    <g transform="translate(136 16) scale(1.158 1.23)">
       <path class="ink" d="M2 0h72v1h1v1h1v24h-1v1h-1v1H44v2h12v1h1v8h-1v1h-3v1H23v-1h-3v-1h-1v-8h1v-1h12v-2H2v-1H1v-1H0V2h1V1h1z"/>
       <path class="steel" d="M2 1h72v1h1v24h-1v1H2v-1H1V2h1zM20 32h36v6H20z"/>
       <path class="light" d="M2 1h71v1H2zM1 2h1v23H1zM21 31h34v1H21zM20 32h1v5H20z"/>
@@ -94,7 +84,7 @@
     </g>
 
     <!-- Deployment -->
-    <g transform="translate(185 16)">
+    <g transform="translate(289 23)">
       <use href="#spark" x="9" y="7" class="sage"/>
       <use href="#spark" x="34" y="29" class="shade"/>
       <path class="ink" d="M6 24h7v1h2v2h1v5h-2v2h-3v1H7v2H0v-5h2v-4h2v-2h2z"/>
@@ -114,7 +104,7 @@
     </g>
 
     <!-- A customer trying the product on their phone -->
-    <g transform="translate(187 105)">
+    <g transform="translate(289 138)">
       <path class="ink" d="M12 1h10v1h3v2h2v2h1v3h1v9h-2v3h-2v2h-2v3h3v1h3v2h2v3h2v9H1v-9h2v-3h2v-2h3v-1h4v-3h-2v-2H8v-3H6V8h1V5h2V3h3z"/>
       <path fill="#836858" d="M13 2h9v1h3v2h1v2h1v3h1v4h-3v-2h-2v-2h-2v2h-4v1h-5v-1H9v3H7V8h1V6h2V4h3z"/>
       <path fill="#b49072" d="M14 3h6v1h-5v1h-3v2h-2V5h2V4h2z"/>
@@ -132,20 +122,9 @@
       <path class="rose" d="M32 4h3v1h1V4h3v1h1v3h-2v2h-2v1h-1v-1h-2V8h-2V5h1z"/>
     </g>
 
-    <!-- Conversations with customers -->
-    <g transform="translate(13 105)">
-      <path class="ink" d="M3 0h25v1h2v2h1v17h-1v2h-2v1H15v2h-3v2H9v2H5v-6H3v-1H1v-2H0V3h1V1h2z"/>
-      <path class="sage" d="M3 1h25v1h1v1h1v17h-1v1h-1v1H14v2h-3v2H8v2H6v-6H3v-1H2v-1H1V3h1V2h1z"/>
-      <path class="ink" d="M7 9h3v3H7zM14 9h3v3h-3zM21 9h3v3h-3z"/>
-      <path class="ink" d="M19 14h24v1h2v2h1v15h-1v2h-2v1h-3v5h-4v-2h-3v-2h-2v-1H19v-1h-2v-2h-1V17h1v-2h2z"/>
-      <path class="light" d="M19 15h24v1h1v1h1v15h-1v1h-1v1h-4v5h-2v-2h-3v-2h-2v-1H19v-1h-1v-1h-1V17h1v-1h1z"/>
-      <path class="steel" d="M18 31h25V17h2v15h-1v1H19v-1h-1z"/>
-      <path class="slate" d="M27 20h2v-1h5v1h2v4h-2v1h-2v2h-2v-3h2v-1h2v-2h-5v2h-2zM30 28h2v2h-2z"/>
-    </g>
-
     <!-- The team helps Codex when needed. -->
-    <g transform="translate(-89 92)">
-      <g transform="translate(181 11)">
+    <g transform="translate(24 137)">
+      <g>
         <path class="ink" d="M5 1h3V0h7v1h3v2h2v3h1v9h-2v3h-2v3h2v2h2v19H0V25h1v-2h1v-2h3v-2H3v-3H1V7h1V4h1V2h2z"/>
         <path fill="#67515b" d="M6 2h3V1h5v1h3v2h2v4h-5V6h-2v2H9v2H6v5H4v-2H2V7h1V5h1V3h2z"/>
         <path fill="#b7795e" d="M12 7h2v1h3v2h1v6h-2v2h-2v2h-1v3H8v-4H6v-3H4v-3h2v1h1v-4h3V9h2z"/>
@@ -153,7 +132,7 @@
         <path class="sage" d="M5 21h2v2h2v1h5v-2h3v2h2v17H1V25h1v-2h3z"/>
         <path fill="#768660" d="M1 39h4V28h1v13H1z"/>
       </g>
-      <g transform="translate(212 11)">
+      <g transform="translate(31 0)">
         <path class="ink" d="M6 1h10v1h3v2h2v3h1v11h1v5h-2v2h3v3h1v15H0V22h2v-3H0V7h1V5h1V3h2V2h2z"/>
         <path fill="#9c5e4d" d="M6 2h10v1h3v2h1v3h1v10h1v4h-5v-3h-2V9h-3V7h-2v1H6v2H2V6h1V4h3z"/>
         <path fill="#db946f" d="M6 3h7v1H7v1H5v1H4V4h2z"/>
@@ -162,7 +141,7 @@
         <path class="slate" d="M14 22h3v1h2v2h2v1h2v3h1v13H4V25h8v-1h2z"/>
         <path class="shade" d="M15 22h2v1h2v2h2v1h-3v-2h-3z"/>
       </g>
-      <g transform="translate(193 17)">
+      <g transform="translate(12 6)">
         <path class="ink" d="M9 2h9v1h3v2h2v2h1v5h1v5h-1v2h-2v2h-2v1h3v1h2v2h2v10h-2v2H1v-1H0v-8h1v-3h2v-2h3v-1h3v-2H7v-2H5v-2H4V9h1V6h2V4h2z"/>
         <path fill="#836858" d="M10 3h8v1h3v2h1v2h1v3h-3v-1h-2V9h-3v1h-2v2h-3v2H8v-2H6v2H5V9h1V7h2V5h2z"/>
         <path fill="#b49072" d="M10 4h6v1h-5v1H9v1H8V5h2z"/>
@@ -180,33 +159,18 @@
       </g>
     </g>
   </g>
-  <g class="large-screen">
-    <text class="goal" x="360" y="76">/goal</text>
-    <text class="command" x="360" y="101">"keep solving issues"</text>
-  </g>
-  <g class="small-screen">
-    <text class="goal" x="360" y="68">/goal</text>
-    <text class="command" x="360" y="88">"keep solving<tspan x="360" dy="20"> issues"</tspan></text>
-  </g>
-  <text class="label" x="300" y="29">next issue</text>
-  <text class="label" x="522" y="92">PR</text>
-  <text class="review" x="493" y="263">optional review</text>
-  <g>
-    <text class="who" x="108" y="196">Your team</text>
-    <text x="108" y="225">files issues</text>
-    <text class="who" x="360" y="196">Codex session</text>
-    <text x="360" y="225">on its own Mac mini</text>
-    <text class="who" x="612" y="196">CI/CD</text>
-    <text x="612" y="225">tests &amp; deploys</text>
+  <text class="goal" x="360" y="56">/goal</text>
+  <text class="command" x="360" y="73">"keep solving<tspan x="360" dy="16"> issues"</tspan></text>
+  <text class="flow" x="298" y="24">next issue</text>
+  <text class="flow" x="534" y="68">PR</text>
 
-    <text class="who" x="108" y="473">Customer chats</text>
-    <text x="108" y="502">help you decide</text>
-    <text x="108" y="527">what to build</text>
-    <text class="who" x="360" y="473">Your team</text>
-    <text x="360" y="502">gives input and</text>
-    <text x="360" y="527">validates as needed</text>
-    <text class="who" x="612" y="473">Customers</text>
-    <text x="612" y="502">try it out and</text>
-    <text x="612" y="527">give feedback</text>
-  </g>
+  <text x="104" y="160">GitHub issues</text>
+  <text x="360" y="160">Codex session</text>
+  <text class="note" x="360" y="183">on its own Mac mini</text>
+  <text x="616" y="160">Test &amp; deploy</text>
+  <text class="optional" x="322" y="251">input &amp; review as needed</text>
+
+  <text x="104" y="385">Your team</text>
+  <text x="616" y="385">Customers</text>
+  <text class="flow" x="364" y="309">conversations &amp; feedback</text>
 </svg>
