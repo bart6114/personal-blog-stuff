@@ -13,7 +13,7 @@ I've been using Astra 6.3 quite a bit in goal mode lately and it's been very imp
   <figcaption>The project board in the SDLC studio I'm tinkering with.</figcaption>
 </figure>
 
-How do I make the studio generic enough for most development teams to adopt, while keeping the mental model as simple as possible for the developer using it?
+A question I've been working on is “How do I make the studio generic enough for most development teams to adopt, while keeping the mental model as simple as possible for the developer using it?”
 
 While nibbling away at this problem over a few too many coffees, I started wondering how little of the studio I'd actually need.
 
