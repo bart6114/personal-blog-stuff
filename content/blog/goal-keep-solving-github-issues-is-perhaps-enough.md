@@ -54,9 +54,9 @@ If you can keep up with the reviews, scaling this should be fairly straightforwa
 
 Mind you, I suspect one agent running round the clock could already solve issues faster than your product managers can write them up, and open PRs faster than your developers can review them.
 
-Some of this will probably require a bit of custom tooling, but that shouldn't take much more than a few prompts. For instance, you could hook the agent up to Slack or have it group related changes for PR review.
+Some of this will probably require a bit of custom tooling, but that shouldn't take much more than a few prompts. For instance, you could hook the agent up to Slack<sup><a href="#note-input" id="ref-input" data-footnote-ref aria-label="Footnote 10" role="doc-noteref">10</a></sup> or have it group related changes for PR review.
 
-As someone trying to move the product forward,<sup><a href="#note-roles" id="ref-roles" data-footnote-ref aria-label="Footnote 10" role="doc-noteref">10</a></sup> I'd be talking to customers. I can turn those conversations into issues, answer questions and validate changes where needed, all in GitHub.<sup><a href="#note-input" id="ref-input" data-footnote-ref aria-label="Footnote 11" role="doc-noteref">11</a></sup>
+That leaves me<sup><a href="#note-roles" id="ref-roles" data-footnote-ref aria-label="Footnote 11" role="doc-noteref">11</a></sup> with the minor task of talking to customers and figuring out what's actually worth building.
 
 Perhaps that's enough. With this setup, you basically have a virtual teammate who never gets tired.
 
@@ -123,11 +123,11 @@ Keep the goal active. While idle, check every 15 minutes for new issues, replies
     <li id="note-review-limit" role="doc-endnote">
       <p><math><mi>x</mi></math> is the number of PRs you can review before “Looks good to me” becomes an act of faith. <a href="#ref-review-limit" data-footnote-backref aria-label="Back to reference 9" role="doc-backlink">↩</a></p>
     </li>
-    <li id="note-roles" role="doc-endnote">
-      <p>That could be a developer, a product manager, an analyst, etc. <a href="#ref-roles" data-footnote-backref aria-label="Back to reference 10" role="doc-backlink">↩</a></p>
-    </li>
     <li id="note-input" role="doc-endnote">
-      <p>To be fair, I don't particularly like going back and forth with an agent in GitHub issue comments. It's sloooow and intransparent. I'd probably hook the agent up to Slack or Telegram so it can ping the right person and get an answer straight away. <a href="#ref-input" data-footnote-backref aria-label="Back to reference 11" role="doc-backlink">↩</a></p>
+      <p>To be fair, I don't particularly like going back and forth with an agent in GitHub issue comments. It's sloooow and intransparent. I'd probably hook the agent up to Slack or Telegram so it can ping the right person and get an answer straight away. <a href="#ref-input" data-footnote-backref aria-label="Back to reference 10" role="doc-backlink">↩</a></p>
+    </li>
+    <li id="note-roles" role="doc-endnote">
+      <p>That could be a developer, a product manager, an analyst, etc. <a href="#ref-roles" data-footnote-backref aria-label="Back to reference 11" role="doc-backlink">↩</a></p>
     </li>
   </ol>
 </section>
