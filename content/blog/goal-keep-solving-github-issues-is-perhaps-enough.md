@@ -56,9 +56,7 @@ Mind you, I suspect one agent running round the clock could already solve issues
 
 Some of this will probably require a bit of custom tooling, but that shouldn't take much more than a few prompts. I'd hook the agent up to Slack, for instance.
 
-Say I reported that my new delivery address disappears as soon as I refresh the page. The agent could ping me with a link to a preview and ask, “Mind giving that another go?”
-
-Our PR review skill generates a report that groups related code changes by what they do. A developer reviewing the PR can expand “Change delivery address” and follow the change from the form through the API to the database, with the relevant tests alongside it.
+Our PR review skill generates a report that groups related code changes by what they do. A developer reviewing a fix for the delivery address form can expand “Change delivery address” and follow the change from the form through the API to the database, with the relevant tests alongside it.
 
 Once the fix is live, ask me whether my address sticks and I'll tell you it does. Ask me why I changed it in the first place and you'll find out I was trying to get the order I placed yesterday delivered to the right house.
 
