@@ -1,10 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1104" viewBox="0 -6 720 552" role="img" aria-labelledby="title description">
   <title id="title">An AI-native software factory</title>
-  <desc id="description">Your team talks to customers and files GitHub issues. A Codex session on its own Mac mini runs /goal "keep solving issues". It asks for input or validation when needed, opens a pull request and picks up the next issue. CI/CD tests and deploys changes. Customer feedback starts the next conversation.</desc>
+  <desc id="description">Your team talks to customers and files GitHub issues. A Codex session on its own Mac mini runs /goal "keep solving issues". It asks for input when needed, opens a pull request and picks up the next issue. The team can review the pull request before CI/CD deploys the change. Customer feedback starts the next conversation.</desc>
   <style>
     text { text-anchor: middle; font: 16px ui-monospace, Menlo, Consolas, monospace; fill: #484953 }
     .who { font-weight: bold; font-size: 19px; fill: #232333 }
     .label { fill: #465e8f; font-weight: bold }
+    .review { fill: #836858; font-weight: bold }
     .goal { font-size: 20px; fill: #fff }
     .command { font-size: 15.5px; font-weight: bold; fill: #b7cd99 }
     .small-screen { display: none }
@@ -55,6 +56,9 @@
       <use href="#tip" transform="translate(119 80) rotate(-90)"/>
       <path d="M120 85v2h-1v-2zM120 89v2h-1v-2zM120 93v2h-1v-2z"/>
       <use href="#tip" transform="translate(120 100) rotate(90)"/>
+      <!-- A PR can go to the team for review while Codex moves on. -->
+      <path d="M164.5 38V81M164.5 90v2.5h-30V97" stroke="#836858" stroke-dasharray="2 2" fill="none"/>
+      <use href="#tip" transform="translate(135 101) rotate(90)"/>
     </g>
     <use href="#shadow" x="36" y="53"/>
     <use href="#shadow" x="120" y="53"/>
@@ -186,6 +190,7 @@
   </g>
   <text class="label" x="300" y="29">next issue</text>
   <text class="label" x="522" y="92">PR</text>
+  <text class="review" x="493" y="263">optional review</text>
   <g>
     <text class="who" x="108" y="196">Your team</text>
     <text x="108" y="225">files issues</text>
