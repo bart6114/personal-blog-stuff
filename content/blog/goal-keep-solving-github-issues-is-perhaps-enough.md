@@ -31,7 +31,7 @@ Give it access to the repository, the documentation, the logs and whatever else 
 
 The interesting bit for me is *keep*. Say I log a bug tomorrow and we decide it's worth fixing. Why would I have to go back to Codex and ask it to fix that one as well?
 
-I built a large part of [leuven.site](https://leuven.site/) this way.<sup><a href="#note-leuven" id="ref-leuven" data-footnote-ref aria-label="Footnote 2" role="doc-noteref">2</a></sup>
+By the way, I built a large part of [leuven.site](https://leuven.site/) this way.
 
 <figure class="article-image">
   <a href="/media/goal-keep-solving-github-issues-is-perhaps-enough/leuven-grote-markt.jpg"><img src="/media/goal-keep-solving-github-issues-is-perhaps-enough/leuven-grote-markt.jpg" alt="A 3D view of Leuven's Grote Markt on leuven.site, looking across the rooftops towards the town hall." /></a>
@@ -65,7 +65,7 @@ Once the fix is live, ask me whether my address sticks and I'll tell you it does
 
 Perhaps we should let people change the delivery address on an open order. That might be worth a GitHub issue.
 
-As someone trying to move the product forward,<sup><a href="#note-roles" id="ref-roles" data-footnote-ref aria-label="Footnote 3" role="doc-noteref">3</a></sup> I'd be talking to customers. I can turn those conversations into issues, answer questions and validate changes where needed, all in GitHub.<sup><a href="#note-input" id="ref-input" data-footnote-ref aria-label="Footnote 4" role="doc-noteref">4</a></sup>
+As someone trying to move the product forward,<sup><a href="#note-roles" id="ref-roles" data-footnote-ref aria-label="Footnote 2" role="doc-noteref">2</a></sup> I'd be talking to customers. I can turn those conversations into issues, answer questions and validate changes where needed, all in GitHub.<sup><a href="#note-input" id="ref-input" data-footnote-ref aria-label="Footnote 3" role="doc-noteref">3</a></sup>
 
 Perhaps that's enough. With this setup, you basically have a virtual teammate who never gets tired.
 
@@ -101,14 +101,11 @@ Keep the goal active. While idle, check every 15 minutes for new issues, replies
     <li id="note-machine" role="doc-endnote">
       <p>A Mac mini, a VM with a rich desktop environment, whatever you fancy. <a href="#ref-machine" data-footnote-backref aria-label="Back to reference 1" role="doc-backlink">↩</a></p>
     </li>
-    <li id="note-leuven" role="doc-endnote">
-      <p>The original took a bit longer to build. In its defence, you can get a beer there. <a href="#ref-leuven" data-footnote-backref aria-label="Back to reference 2" role="doc-backlink">↩</a></p>
-    </li>
     <li id="note-roles" role="doc-endnote">
-      <p>That could be a developer, a product manager, an analyst, etc. <a href="#ref-roles" data-footnote-backref aria-label="Back to reference 3" role="doc-backlink">↩</a></p>
+      <p>That could be a developer, a product manager, an analyst, etc. <a href="#ref-roles" data-footnote-backref aria-label="Back to reference 2" role="doc-backlink">↩</a></p>
     </li>
     <li id="note-input" role="doc-endnote">
-      <p>To be fair, I don't particularly like going back and forth with an agent in GitHub issue comments. It's sloooow and intransparent. I'd probably hook the agent up to Slack or Telegram so it can ping the right person and get an answer straight away. <a href="#ref-input" data-footnote-backref aria-label="Back to reference 4" role="doc-backlink">↩</a></p>
+      <p>To be fair, I don't particularly like going back and forth with an agent in GitHub issue comments. It's sloooow and intransparent. I'd probably hook the agent up to Slack or Telegram so it can ping the right person and get an answer straight away. <a href="#ref-input" data-footnote-backref aria-label="Back to reference 3" role="doc-backlink">↩</a></p>
     </li>
   </ol>
 </section>
