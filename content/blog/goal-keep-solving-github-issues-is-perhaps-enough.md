@@ -54,7 +54,7 @@ If you can keep up with the reviews, scaling this should be fairly straightforwa
 
 Mind you, I suspect one agent running round the clock could already solve issues faster than your product managers can write them up, and open PRs faster than your developers can review them.
 
-Some of this will probably require a bit of custom tooling. I'd hook the agent up to Slack, for instance.
+Some of this will probably require a bit of custom tooling, but that shouldn't take much more than a few prompts. I'd hook the agent up to Slack, for instance.
 
 Say I reported that my new delivery address disappears as soon as I refresh the page. The agent could ping me with a link to a preview and ask, “Mind giving that another go?”
 
