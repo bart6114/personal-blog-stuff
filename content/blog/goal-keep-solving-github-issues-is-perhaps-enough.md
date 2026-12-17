@@ -15,7 +15,7 @@ I've been using Astra 6.3 quite a bit in goal mode lately and it's been very imp
 
 A question I've been working on is “How do I make the studio generic enough for most development teams to adopt, while keeping the mental model as simple as possible for the developer using it?”
 
-While nibbling away at this problem over a few too many coffees, I started wondering how little of the studio I'd actually need.
+I've been nibbling away at this problem over a few too many coffees. Given how good long-running Codex sessions have become, I started wondering how little of the studio I'd actually need.
 
 What if I just ran Codex on a Mac mini and gave it one long-term goal?
 
