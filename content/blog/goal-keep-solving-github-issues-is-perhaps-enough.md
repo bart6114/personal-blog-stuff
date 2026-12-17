@@ -54,15 +54,11 @@ If you can keep up with the reviews, scaling this should be fairly straightforwa
 
 Mind you, I suspect one agent running round the clock could already solve issues faster than your product managers can write them up, and open PRs faster than your developers can review them.
 
-Some of this will probably require a bit of custom tooling. You could create a GitHub issue for that as well.
+Some of this will probably require a bit of custom tooling. I'd hook the agent up to Slack, for instance.
 
-> Whenever a PR fixes a bug, have CI deploy a preview and post the link in the original issue. If the fix needs validating, ask whoever reported the bug to try it out. Run our PR review skill and link to the report from the PR.
+Say I reported that my new delivery address disappears as soon as I refresh the page. The agent could ping me with a link to a preview and ask, “Mind giving that another go?”
 
-I suspect I'd spend quite a bit more time figuring out how to make this configurable for everyone than it would take you to have Codex set it up for your team.
-
-Say I reported that my new delivery address disappears as soon as I refresh the page. I can try that again in the preview.
-
-The report groups related code changes by what they do. A developer reviewing the PR can expand “Change delivery address” and follow the change from the form through the API to the database, with the relevant tests alongside it.
+Our PR review skill generates a report that groups related code changes by what they do. A developer reviewing the PR can expand “Change delivery address” and follow the change from the form through the API to the database, with the relevant tests alongside it.
 
 Once the fix is live, ask me whether my address sticks and I'll tell you it does. Ask me why I changed it in the first place and you'll find out I was trying to get the order I placed yesterday delivered to the right house.
 
