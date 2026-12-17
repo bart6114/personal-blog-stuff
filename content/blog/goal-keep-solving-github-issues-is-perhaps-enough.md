@@ -29,7 +29,11 @@ Give it access to the repository, the documentation, the logs and whatever else 
   <img src="/media/goal-keep-solving-github-issues-is-perhaps-enough/issue-loop.svg" width="720" height="400" alt="Your team talks to customers and files GitHub issues. One Codex session on its own Mac mini runs /goal “keep solving issues”. It asks for input as needed, opens a PR and picks up the next issue. The team reviews PRs that need human validation. CI/CD tests and deploys changes. Customer feedback helps the team decide what to build next." />
 </figure>
 
-The interesting bit for me is *keep*. Say I log a bug tomorrow and we decide it's worth fixing. Why would I have to go back to Codex and ask it to fix that one as well?
+That little word *keep* used to involve quite a bit of plumbing. You had to keep track of where the agent left off and figure out what context to pass along to the next session.
+
+Codex has got so good at working for long stretches and managing its own context that you can get surprisingly far with a single session, a few skills and the right instructions.
+
+Perhaps all we needed was for the agents to get good enough?
 
 By the way, I built a large part of [leuven.site](https://leuven.site/) this way.
 
