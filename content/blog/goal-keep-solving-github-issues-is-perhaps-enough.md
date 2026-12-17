@@ -33,7 +33,9 @@ That little word *keep* used to involve quite a bit of plumbing. You had to keep
 
 Codex has got so good at working for long stretches and managing its own context<sup><a href="#note-questions" id="ref-questions" data-footnote-ref aria-label="Footnote 3" role="doc-noteref">3</a></sup> that you can get surprisingly far with a single session, a few skills and the right instructions.
 
-Perhaps all we needed was for the agents to get good enough?
+As the age-old adage goes, “If you want to get something done, just wait for the agents to get good enough.”
+
+Perhaps they just did.
 
 By the way, I built a large part of [leuven.site](https://leuven.site/) this way.
 
