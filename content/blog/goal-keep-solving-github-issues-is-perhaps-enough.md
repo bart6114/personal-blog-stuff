@@ -68,6 +68,8 @@ Codex needs a working checkout and [GitHub CLI](https://cli.github.com/) (`gh`) 
 
 If we run out of issues at 10 in the morning and I add one after lunch, I'd like Codex to pick it up without me having to set the [goal](https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex) again.
 
+All that's left to do is run the one-liner from the title. It seems to have grown a tad.
+
 <pre style="white-space: pre-wrap"><code>/goal Keep solving GitHub issues in this repo, one at a time. Follow AGENTS.md.
 
 Before starting work, use gh to check the open issues and PRs. If fewer than three PRs are waiting for review, pick the oldest open issue with no assignee, linked PR or blocked label.
