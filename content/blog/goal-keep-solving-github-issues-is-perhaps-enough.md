@@ -54,13 +54,7 @@ If you can keep up with the reviews, scaling this should be fairly straightforwa
 
 Mind you, I suspect one agent running round the clock could already solve issues faster than your product managers can write them up, and open PRs faster than your developers can review them.
 
-Some of this will probably require a bit of custom tooling, but that shouldn't take much more than a few prompts. I'd hook the agent up to Slack, for instance.
-
-Our PR review skill generates a report that groups related code changes by what they do. A developer reviewing a fix for the delivery address form can expand “Change delivery address” and follow the change from the form through the API to the database, with the relevant tests alongside it.
-
-Once the fix is live, ask me whether my address sticks and I'll tell you it does. Ask me why I changed it in the first place and you'll find out I was trying to get the order I placed yesterday delivered to the right house.
-
-Perhaps we should let people change the delivery address on an open order. That might be worth a GitHub issue.
+Some of this will probably require a bit of custom tooling, but that shouldn't take much more than a few prompts. I'd hook the agent up to Slack, for instance, and have it run our PR review skill. It gives you an overview of the changes grouped by what they do. You can expand each group to follow a change from the UI through the API to the database, with the relevant tests alongside it.
 
 As someone trying to move the product forward,<sup><a href="#note-roles" id="ref-roles" data-footnote-ref aria-label="Footnote 10" role="doc-noteref">10</a></sup> I'd be talking to customers. I can turn those conversations into issues, answer questions and validate changes where needed, all in GitHub.<sup><a href="#note-input" id="ref-input" data-footnote-ref aria-label="Footnote 11" role="doc-noteref">11</a></sup>
 
