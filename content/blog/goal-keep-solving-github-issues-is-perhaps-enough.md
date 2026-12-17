@@ -35,28 +35,21 @@ Codex has got so good at working for long stretches and managing its own context
 
 As the age-old adage goes, “If you want to get something done, just wait for the agents to get good enough.”
 
-Perhaps they just did.
-
-By the way, I built a large part of [leuven.site](https://leuven.site/) this way.
-
-<figure class="article-image">
-  <a href="/media/goal-keep-solving-github-issues-is-perhaps-enough/leuven-grote-markt.jpg"><img src="/media/goal-keep-solving-github-issues-is-perhaps-enough/leuven-grote-markt.jpg" alt="A 3D view of Leuven's Grote Markt on leuven.site, looking across the rooftops towards the town hall." /></a>
-  <figcaption>Leuven's Grote Markt, with Sint-Pieterskerk in the foreground.</figcaption>
-</figure>
+Perhaps they just did.<sup><a href="#note-leuven" id="ref-leuven" data-footnote-ref aria-label="Footnote 4" role="doc-noteref">4</a></sup>
 
 ## An AI-native software factory?
 
 Could that one machine, running Codex with that goal active, serve as an AI-native software factory for a whole team?
 
-You'd obviously have to tweak a few things to get this to work for your team.<sup><a href="#note-process" id="ref-process" data-footnote-ref aria-label="Footnote 4" role="doc-noteref">4</a></sup>
+You'd obviously have to tweak a few things to get this to work for your team.<sup><a href="#note-process" id="ref-process" data-footnote-ref aria-label="Footnote 5" role="doc-noteref">5</a></sup>
 
-- Let the agent pick up only one issue at a time.<sup><a href="#note-one-issue" id="ref-one-issue" data-footnote-ref aria-label="Footnote 5" role="doc-noteref">5</a></sup>
+- Let the agent pick up only one issue at a time.<sup><a href="#note-one-issue" id="ref-one-issue" data-footnote-ref aria-label="Footnote 6" role="doc-noteref">6</a></sup>
 - Only let the agent pick up well-defined issues that add value and fit with where you want to take the product.
 - Give it clear guidelines on architecture and coding conventions.
 - If a change is complex or could have a big impact, have it run the plan by you first.
 - Let routine changes go live as soon as the checks pass. When a PR does need a second pair of eyes, make it easy to assign it to the right person.
 - Be prepared to live with the occasional minor regression. Catch it quickly and have the agent add a test so you don't ship the same bug twice.
-- Perhaps have the agent stop picking up new issues once you have <math><mi>x</mi></math> PRs waiting for review<sup><a href="#note-review-limit" id="ref-review-limit" data-footnote-ref aria-label="Footnote 6" role="doc-noteref">6</a></sup> and start again when you're below that limit.
+- Perhaps have the agent stop picking up new issues once you have <math><mi>x</mi></math> PRs waiting for review<sup><a href="#note-review-limit" id="ref-review-limit" data-footnote-ref aria-label="Footnote 7" role="doc-noteref">7</a></sup> and start again when you're below that limit.
 
 If you can keep up with the reviews, scaling this should be fairly straightforward. Just add another machine running Codex. You'd want to make sure they don't both pick up the same issue.
 
@@ -74,7 +67,7 @@ Once the fix is live, ask me whether my address sticks and I'll tell you it does
 
 Perhaps we should let people change the delivery address on an open order. That might be worth a GitHub issue.
 
-As someone trying to move the product forward,<sup><a href="#note-roles" id="ref-roles" data-footnote-ref aria-label="Footnote 7" role="doc-noteref">7</a></sup> I'd be talking to customers. I can turn those conversations into issues, answer questions and validate changes where needed, all in GitHub.<sup><a href="#note-input" id="ref-input" data-footnote-ref aria-label="Footnote 8" role="doc-noteref">8</a></sup>
+As someone trying to move the product forward,<sup><a href="#note-roles" id="ref-roles" data-footnote-ref aria-label="Footnote 8" role="doc-noteref">8</a></sup> I'd be talking to customers. I can turn those conversations into issues, answer questions and validate changes where needed, all in GitHub.<sup><a href="#note-input" id="ref-input" data-footnote-ref aria-label="Footnote 9" role="doc-noteref">9</a></sup>
 
 Perhaps that's enough. With this setup, you basically have a virtual teammate who never gets tired.
 
@@ -116,20 +109,26 @@ Keep the goal active. While idle, check every 15 minutes for new issues, replies
     <li id="note-questions" role="doc-endnote">
       <p>Even if you keep bothering it with extra questions while it's at it. <a href="#ref-questions" data-footnote-backref aria-label="Back to reference 3" role="doc-backlink">↩</a></p>
     </li>
+    <li id="note-leuven" role="doc-endnote">
+      <p>I built a good chunk of <a href="https://leuven.site/">leuven.site</a> with Codex in goal mode. <a href="#ref-leuven" data-footnote-backref aria-label="Back to reference 4" role="doc-backlink">↩</a></p>
+      <figure class="article-image">
+        <a href="/media/goal-keep-solving-github-issues-is-perhaps-enough/leuven-grote-markt.jpg"><img src="/media/goal-keep-solving-github-issues-is-perhaps-enough/leuven-grote-markt.jpg" alt="A 3D view of Leuven's Grote Markt on leuven.site, looking across the rooftops towards the town hall." /></a>
+      </figure>
+    </li>
     <li id="note-process" role="doc-endnote">
-      <p>In other words, you need a mature software development process. <a href="#ref-process" data-footnote-backref aria-label="Back to reference 4" role="doc-backlink">↩</a></p>
+      <p>In other words, you need a mature software development process. <a href="#ref-process" data-footnote-backref aria-label="Back to reference 5" role="doc-backlink">↩</a></p>
     </li>
     <li id="note-one-issue" role="doc-endnote">
-      <p>Debatable, but let's assume this for the time being. <a href="#ref-one-issue" data-footnote-backref aria-label="Back to reference 5" role="doc-backlink">↩</a></p>
+      <p>Debatable, but let's assume this for the time being. <a href="#ref-one-issue" data-footnote-backref aria-label="Back to reference 6" role="doc-backlink">↩</a></p>
     </li>
     <li id="note-review-limit" role="doc-endnote">
-      <p><math><mi>x</mi></math> is the number of PRs you can review before “Looks good to me” becomes an act of faith. <a href="#ref-review-limit" data-footnote-backref aria-label="Back to reference 6" role="doc-backlink">↩</a></p>
+      <p><math><mi>x</mi></math> is the number of PRs you can review before “Looks good to me” becomes an act of faith. <a href="#ref-review-limit" data-footnote-backref aria-label="Back to reference 7" role="doc-backlink">↩</a></p>
     </li>
     <li id="note-roles" role="doc-endnote">
-      <p>That could be a developer, a product manager, an analyst, etc. <a href="#ref-roles" data-footnote-backref aria-label="Back to reference 7" role="doc-backlink">↩</a></p>
+      <p>That could be a developer, a product manager, an analyst, etc. <a href="#ref-roles" data-footnote-backref aria-label="Back to reference 8" role="doc-backlink">↩</a></p>
     </li>
     <li id="note-input" role="doc-endnote">
-      <p>To be fair, I don't particularly like going back and forth with an agent in GitHub issue comments. It's sloooow and intransparent. I'd probably hook the agent up to Slack or Telegram so it can ping the right person and get an answer straight away. <a href="#ref-input" data-footnote-backref aria-label="Back to reference 8" role="doc-backlink">↩</a></p>
+      <p>To be fair, I don't particularly like going back and forth with an agent in GitHub issue comments. It's sloooow and intransparent. I'd probably hook the agent up to Slack or Telegram so it can ping the right person and get an answer straight away. <a href="#ref-input" data-footnote-backref aria-label="Back to reference 9" role="doc-backlink">↩</a></p>
     </li>
   </ol>
 </section>

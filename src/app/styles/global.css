@@ -691,6 +691,10 @@ td {
   margin-bottom: 0;
 }
 
+.article-body [data-footnotes] .article-image {
+  margin-block: 0 1em;
+}
+
 .article-body [data-footnote-ref] {
   scroll-margin-top: 1.5rem;
 }
@@ -735,6 +739,10 @@ td {
     left: calc(100% + 36px);
     width: 220px;
     padding: 0;
+  }
+
+  .article-body[data-sidenotes] [data-footnotes] .article-image:last-child {
+    margin-bottom: 0;
   }
 }
 
