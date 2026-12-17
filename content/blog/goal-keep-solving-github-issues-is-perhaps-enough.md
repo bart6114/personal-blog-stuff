@@ -34,7 +34,7 @@ Codex has got so good at working for long stretches and managing its own context
 
 As the age-old adage goes, “If you want to get something done, just wait for the agents to get good enough.”
 
-Perhaps they just did.<sup><a href="#note-leuven" id="ref-leuven" data-footnote-ref aria-label="Footnote 6" role="doc-noteref">6</a></sup>
+Perhaps they just did?<sup><a href="#note-leuven" id="ref-leuven" data-footnote-ref aria-label="Footnote 6" role="doc-noteref">6</a></sup>
 
 ## An AI-native software factory?
 
