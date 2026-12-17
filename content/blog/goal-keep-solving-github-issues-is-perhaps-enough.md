@@ -52,6 +52,8 @@ You'd obviously have to tweak a few things to get this to work for your team.<su
 
 If you can keep up with the reviews, scaling this should be fairly straightforward. Just add another machine running Codex. You'd want to make sure they don't both pick up the same issue.
 
+Mind you, I suspect one agent running round the clock could already solve issues faster than your product managers can write them up, and open PRs faster than your developers can review them.
+
 Some of this will probably require a bit of custom tooling. You could create a GitHub issue for that as well.
 
 > Whenever a PR fixes a bug, have CI deploy a preview and post the link in the original issue. If the fix needs validating, ask whoever reported the bug to try it out. Run our PR review skill and link to the report from the PR.
