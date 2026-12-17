@@ -38,6 +38,8 @@ By the way, I built a large part of [leuven.site](https://leuven.site/) this way
   <figcaption>Leuven's Grote Markt, with Sint-Pieterskerk in the foreground.</figcaption>
 </figure>
 
+## Is this an AI-native software factory?
+
 Could that one machine, running Codex with that goal active, serve as an AI-native software factory for a whole team?
 
 You'd obviously have to tweak a few things to get this to work for your team.
