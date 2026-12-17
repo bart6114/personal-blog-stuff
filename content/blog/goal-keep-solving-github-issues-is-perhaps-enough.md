@@ -10,7 +10,7 @@ I've been using Astra 6.3 quite a bit in goal mode lately and it's been very imp
 
 The idea is to give the whole team one place to work with agents throughout the software development lifecycle (SDLC). The *AI-native* bit, to me, is that once we've decided what's worth building, the agents get on with it. They rope in the right person when they need a decision or a second pair of eyes.
 
-If I'm the one being roped in, I'd like to see at a glance which agent sessions are running, what they're working on and which ones need my input. For a UI bug, a couple of screenshots (before and after) and a link to try the fix might be all I need.
+For this to work, everyone on the team needs to see at a glance which agent sessions are running, what each agent is working on and whose input it needs. Whoever gets pinged should be able to respond without having to read through the entire session. For a UI bug, a couple of screenshots (before and after) and a link to try the fix might be enough.
 
 A question I've been working on is “How do I make the studio generic enough for most development teams to adopt, while keeping the mental model as simple as possible for the developer using it?”
 
