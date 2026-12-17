@@ -6,7 +6,7 @@ draft: true
 tags: []
 ---
 
-I've been using Astra 6.3 quite a bit in goal mode lately and it's honestly blowing my mind. Somewhat ironically, one of the things I used it for was a major refactor of an AI-native SDLC studio I'm tinkering with.
+I've been using Astra 6.3 quite a bit in goal mode lately and it's been very impressive. Somewhat ironically, one of the things I used it for was a major refactor of an AI-native SDLC studio I'm tinkering with.
 
 <figure class="article-image">
   <a href="/media/goal-keep-solving-github-issues-is-perhaps-enough/studio-issue-review.png"><img src="/media/goal-keep-solving-github-issues-is-perhaps-enough/studio-issue-review.png" alt="Project board with a question about a Markdown export and the review panel open for a keyboard focus fix." /></a>
