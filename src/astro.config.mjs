@@ -41,6 +41,15 @@ export default defineConfig({
     format: "directory"
   },
   integrations: [
+    {
+      name: "dev-annotations",
+      hooks: {
+        "astro:server:setup": async ({ server }) => {
+          const { annotationHandler } = await import("./scripts/codex-annotations.mjs");
+          server.middlewares.use("/__dev/annotations", annotationHandler(process.env.CODEX_THREAD_ID));
+        }
+      }
+    },
     { name: "blog-media", hooks: { "astro:build:done": excludeUnpublishedMedia } },
     llmsTxt({
       name: "barts.space",

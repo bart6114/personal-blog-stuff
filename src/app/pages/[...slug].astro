@@ -2,6 +2,7 @@
 import { render, type CollectionEntry } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import ArticleBody from "../components/ArticleBody.astro";
+import Annotations from "../dev/Annotations.astro";
 import { formatPostDate, getVisiblePosts, isPublishedPost } from "../lib/posts";
 
 interface Props {
@@ -44,4 +45,5 @@ const isPreview = !isPublishedPost(post.data);
       <p class="article-tags" aria-label="Tags">{post.data.tags.map((tag) => <span>#{tag}</span>)}</p>
     )}
   </article>
+  {import.meta.env.DEV && <Annotations slug={post.data.slug} />}
 </BaseLayout>

@@ -27,6 +27,14 @@ The flag only applies during development. Production builds and feeds always exc
 
 The public site is statically generated and deployed through Cloudflare Workers Static Assets. Published articles keep explicit root-level slugs such as `/loofah-a-vault-free-meeting-transcriber/`.
 
+## Annotating a local preview
+
+Start `npm run dev` or `npm run dev:drafts` from the Codex chat you want to use. Open an article on localhost, select a passage and choose **Annotate**. Check the chat name, add an edit request or question and choose **Send to Codex**. You can also press Cmd+Enter or Ctrl+Enter to open the form and again to send.
+
+The dev server uses the inherited `CODEX_THREAD_ID` and the local Codex app-server daemon. Sending gives that chat the article filename, selected text and note. It can edit the source files with the chat's existing permissions. If the preview was started outside Codex or the daemon is unavailable, **Copy for Codex** copies the annotation for manual pasting. Restart the server from another chat to switch destinations.
+
+Run `node --test scripts/codex-annotations.test.mjs` from `src/` to test delivery with a local stand-in for Codex.
+
 ## Article images
 
 Put article images in `src/public/media/<post-slug>/` and reference them in Markdown with `![Alt text](/media/<post-slug>/photo.jpeg)`. Article rendering imports local JPEG, PNG, WebP, and AVIF files into Astro's built-in image service, which generates WebP variants at build time, up to 1440 pixels wide for the 720-pixel reading column. Images include responsive sizes, explicit dimensions, lazy loading, and asynchronous decoding. Keep the sizes in `src/app/lib/images.ts` aligned with the reading width and page gutters in the CSS.

@@ -1,0 +1,70 @@
+#blog-annotations {
+  font-size: 0.875rem;
+  line-height: 1.5;
+
+  button, textarea {
+    font: inherit;
+    color: var(--text);
+    background: var(--background);
+    padding: 0.55rem 0.8rem;
+    border-radius: 6px;
+    border: 1px solid var(--rule);
+  }
+
+  button { cursor: pointer; }
+  button:disabled { opacity: 0.55; cursor: default; }
+  button:enabled:hover { text-decoration: underline; }
+  button[type="submit"], .copy { background: var(--link-accent); }
+
+  .annotate:not([hidden]), .toast:not(:empty) {
+    position: fixed;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    background: var(--text);
+    color: var(--background);
+    border-radius: 6px;
+    padding: 0.5rem 0.8rem;
+    box-shadow: 0 3px 12px var(--rule);
+  }
+
+  .annotate svg { color: var(--link-accent); }
+  .toast { bottom: 1.25rem; left: 50%; transform: translateX(-50%); width: max-content; max-width: 90vw; }
+
+  dialog {
+    width: min(94vw, 30rem);
+    max-height: 90dvh;
+    padding: clamp(1rem, 4vw, 1.5rem);
+    border-radius: 10px;
+    border: 1px solid var(--rule);
+    background: var(--background);
+    color: var(--text);
+    box-shadow: 0 8px 36px var(--rule);
+  }
+
+  dialog::backdrop { background: var(--rule); }
+  h2 { margin: 0; font-size: 1rem; }
+  blockquote {
+    margin: 1rem 0;
+    padding: 0.6rem 0.8rem;
+    border-left: 3px solid var(--link-accent);
+    background: var(--surface);
+    font-style: normal;
+    white-space: pre-wrap;
+    max-height: 18dvh;
+    overflow: auto;
+  }
+
+  textarea {
+    display: block;
+    margin-top: 0.35rem;
+    width: 100%;
+    resize: vertical;
+    font-size: 1rem;
+  }
+  textarea:focus { outline: 2px solid var(--link-accent); outline-offset: 1px; }
+  .destination { margin: 0.7rem 0 1rem; color: var(--muted); font-size: 0.78rem; }
+  .actions { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: flex-end; }
+  [hidden], .toast:empty { display: none; }
+}

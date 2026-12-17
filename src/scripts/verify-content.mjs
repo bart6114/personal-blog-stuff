@@ -217,6 +217,9 @@ if (distExists) {
     const details = await stat(join(distDir, relative));
     if (!details.isFile()) continue;
     const source = await readFile(join(distDir, relative), "utf8");
+    if (source.includes("/__dev/annotations") || source.includes("blog-annotations")) {
+      throw new Error(`Development annotation tools leaked into dist/${relative}`);
+    }
     if (source.includes("bear-images.sfo2.cdn.digitaloceanspaces.com")) throw new Error(`Bear CDN reference in dist/${relative}`);
   }
 }
